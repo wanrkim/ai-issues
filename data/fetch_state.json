@@ -1,59 +1,59 @@
 {
   "feed:https://openai.com/news/rss.xml": {},
   "feed:https://deepmind.google/blog/feed/basic/": {
-    "last_modified": "Tue, 08 Dec 2026 14:20:38 GMT"
+    "etag": "\"vKsqkg\""
   },
   "feed:https://huggingface.co/blog/feed.xml": {
-    "etag": "W/\"432fb-GTKn7gzKByyR1XJbvan8OSWoRB8\""
+    "etag": "W/\"432ed-IXq+iQ/9e+rM8MNyWcOG8GDRGGI\""
   },
   "feed:https://nvidianews.nvidia.com/releases.xml": {
-    "etag": "W/\"6b182cd1-858c\"",
-    "last_modified": "Tue, 08 Dec 2026 16:14:09 GMT"
+    "etag": "W/\"6b188f40-858c\"",
+    "last_modified": "Tue, 08 Dec 2026 23:14:08 GMT"
   },
   "feed:https://techcrunch.com/category/artificial-intelligence/feed/": {
-    "etag": "W/\"d34c3b2f89699ccebd58755d3e6588dd\"",
-    "last_modified": "Tue, 08 Dec 2026 18:04:08 GMT"
+    "etag": "W/\"79131187a1ede003bd3813949085583e\"",
+    "last_modified": "Wed, 09 Dec 2026 04:37:54 GMT"
   },
   "feed:https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-    "etag": "W/\"43e8e2862c69ae1530279ab6314cb0e9\""
+    "etag": "W/\"2cb64224c47e5004786b77b9918043fe\""
   },
   "feed:https://www.wired.com/feed/tag/ai/latest/rss": {},
   "feed:https://www.technologyreview.com/feed/": {
-    "etag": "W/\"7ac2b162a08122e591ce811b64a10b2c\"",
-    "last_modified": "Tue, 08 Dec 2026 17:00:11 GMT"
+    "etag": "W/\"d385f870dfdd9ed0591c5c1dbaffb2c0\"",
+    "last_modified": "Tue, 08 Dec 2026 20:54:32 GMT"
   },
   "feed:https://feeds.arstechnica.com/arstechnica/technology-lab": {
-    "etag": "\"4928589d1eb2e0a1c3855594719bf723\"",
-    "last_modified": "Tue, 08 Dec 2026 17:53:05 GMT"
+    "etag": "\"84e8b683c1147a18f75253f550e47247\"",
+    "last_modified": "Tue, 08 Dec 2026 23:27:28 GMT"
   },
   "feed:https://www.tomshardware.com/feeds/all": {},
   "feed:https://aibusiness.com/rss.xml": {
-    "last_modified": "Tue, 08 Dec 2026 18:05:20 GMT"
+    "last_modified": "Wed, 09 Dec 2026 04:40:43 GMT"
   },
   "feed:https://the-decoder.com/feed/": {
-    "etag": "\"74f15f96b6a6e2f39de76420778545e4\"",
-    "last_modified": "Tue, 08 Dec 2026 13:13:10 GMT"
+    "etag": "\"1049e7ff1974e7092b6b6c07bad03507\"",
+    "last_modified": "Tue, 08 Dec 2026 21:05:34 GMT"
   },
   "feed:https://feeds.feedburner.com/venturebeat/SZYF": {
-    "last_modified": "Tue, 8 Dec 2026 13:16:07 GMT"
+    "last_modified": "Wed, 9 Dec 2026 03:29:12 GMT"
   },
   "feed:https://siliconangle.com/feed/": {
-    "etag": "\"5c3e2d05005f63b04579de5d5b9e7429\"",
-    "last_modified": "Tue, 08 Dec 2026 18:00:16 GMT"
+    "etag": "\"c0e76f751f8ab6f29ad2029113b478c7\"",
+    "last_modified": "Wed, 09 Dec 2026 04:06:52 GMT"
   },
   "feed:https://www.engadget.com/rss.xml": {
-    "etag": "\"96cd6753bf9bf198eb3ea8482c7414f3\"",
-    "last_modified": "Tue, 08 Dec 2026 18:00:00 GMT"
+    "etag": "\"da9b2d4abe1f0633debeea9df6c9bf4d\"",
+    "last_modified": "Wed, 09 Dec 2026 01:00:00 GMT"
   },
   "feed:https://www.cnet.com/rss/news/": {
-    "etag": "W/\"d12795358308bb4600ba8cb33038f69b\"",
-    "last_modified": "Tue, 08 Dec 2026 17:42:28 GMT"
+    "etag": "W/\"95b9b9df54411e6bbab4c6e826997837\"",
+    "last_modified": "Wed, 09 Dec 2026 03:35:57 GMT"
   },
   "feed:https://www.theregister.com/headlines.atom": {},
   "feed:https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910": {},
   "feed:https://semiengineering.com/feed/": {
-    "etag": "W/\"af71c355e2c66dbc350e945b2bc6e1e9\"",
-    "last_modified": "Tue, 08 Dec 2026 16:50:59 GMT"
+    "etag": "W/\"00be077c03dcad253f0c05f0ca433d33\"",
+    "last_modified": "Tue, 08 Dec 2026 19:54:46 GMT"
   },
   "anthropic:sitemap": {},
   "anthropic:seen": [
@@ -547,6 +547,7 @@
     "https://www.anthropic.com/research/mythos-preview",
     "https://www.anthropic.com/research/n-days",
     "https://www.anthropic.com/research/natural-language-autoencoders",
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
     "https://www.anthropic.com/research/next-generation-constitutional-classifiers",
     "https://www.anthropic.com/research/nuclear-safeguards-for-ai",
     "https://www.anthropic.com/research/off-switch-dual-use",
