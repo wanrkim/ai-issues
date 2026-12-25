@@ -1,7 +1,436 @@
 {
-  "updated_at": "2026-12-26T04:42:48+09:00",
-  "count": 877,
+  "updated_at": "2026-12-26T08:51:49+09:00",
+  "count": 865,
   "items": [
+    {
+      "id": "c3461baad7ff589e",
+      "source": "Google News / PBS",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSnBFVGhHLVRpYzlxeFlXbWtFcGI3d1BOS2pDdElHUnNLRnNoZWFLeTRjaDJKaVlFNVhpdGttQy1qcG9wVk84ZHZyby01Y1E1VHNCb2RQT0NuQlFZeWVFWldST2ZMeDUzU3NxTlJSU2Y1WmxtM2RFWkhWR0JHT05fbThXV3FmZ2pFZXN1eHc4aFZZMDh2dFVVOC16RWpESmdqVG1YSUNPc3JKUQ?oc=5",
+      "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027 - PBS",
+      "published_at": "2026-12-26T08:35:53+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027    PBS",
+      "image": null
+    },
+    {
+      "id": "35710db3c345e9f0",
+      "source": "Google News / Technology Org",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzhZOHhNQXc4eTBrYkN0Zjg5MlI0RFBVTXduR3JCLXpPYXhfenF5dnFFWURKVGxZMEpWVVJ6bFlzQzNLaEYyc0RiVzVGRU54Sm1jbzNrZ1U5dFJ3MVlMRHJ1ZnhfS2RsRDBFR2ZiejZ5VlhxU0FGdUc5c3Ewa3RFTWMyRzI4cTVXZHJuQUszSFBYZw?oc=5",
+      "title": "Expert Comment: Can cryptography keep pace with AI? - Technology Org",
+      "published_at": "2026-12-26T08:30:00+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "Expert Comment: Can cryptography keep pace with AI?    Technology Org",
+      "image": null
+    },
+    {
+      "id": "ee245ad4f27ee418",
+      "source": "Google News / Türkiye Today",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZFlPZEo2UDdBd0E2SFNLbVdCamR2bWhxQlF0UXlMR0RiczY3R2lOcnZpSGo4X3V4X0pGR0tDV0hnTlZNd3dEV0Q3MDlQQ0kxTlB4aU41bVJWVDZ0VXZEMGlSQV9lR2pMd0s5MUdaM0I4UGFYeWJnSUlPWUNKYThCZE1icUVZenRncktOQmltUFBkXzNJMTZScWRJRXZkc1Q0RkpkNTJ6MUJmNEFNclJFQk95dnp1RnM?oc=5",
+      "title": "Anthropic, Meta book hunt for AI sparks fears over access to knowledge - Türkiye Today",
+      "published_at": "2026-12-26T08:26:04+09:00",
+      "fetched_at": "2026-12-26T08:51:42+09:00",
+      "snippet": "Anthropic, Meta book hunt for AI sparks fears over access to knowledge    Türkiye Today",
+      "image": null
+    },
+    {
+      "id": "c29ce0efef089af1",
+      "source": "TechCrunch",
+      "axis_hint": "llm",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "published_at": "2026-12-26T08:25:29+09:00",
+      "fetched_at": "2026-12-26T08:51:36+09:00",
+      "snippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "image": null
+    },
+    {
+      "id": "c7a62042621a771c",
+      "source": "Google News / NPR",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tWM042cDd5V3RVMHgzay00bVpOVllxQ2M2LTlRaXpHUFJnVUdXei1YeWRZUnJUeHBWQjZ2VDF6OWhINk1abFpZMVNKQVE5OWhJdXJfN3NOSXA4bkczTWU0NklhX0VTaFJsbGpremxDTlIzM0xESlV4LVZkVUZwcWhtdGMxTGdtdmVuY0wzM19FQXpQNDJoV1p2TDZvY0EwVGhz?oc=5",
+      "title": "'Artificial' makes the OpenAI origin story into a thriller - NPR",
+      "published_at": "2026-12-26T08:11:35+09:00",
+      "fetched_at": "2026-12-26T08:51:42+09:00",
+      "snippet": "'Artificial' makes the OpenAI origin story into a thriller    NPR",
+      "image": null
+    },
+    {
+      "id": "ef610e510eb9fec1",
+      "source": "Google News / AI Weekly",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNTU3Tk9oZ2cwWWlQTkdFbmpyOEZ1X3g4VXZaWmFUNlpDOWw2bW1uczB6LW5pUGhzc2F0NzFlMXd4QXVpb3RSakpUaGdLbUFBUlFEQWRuYlVCTU0yR2hLdGd5WWFKbWg1eDY0ZkVkZnJCdFJ0VVRyU2h0aEl6b1Qwamp1ZEh5UnRTWXVXdGhGczVHX2ZyNGxZNkd6XzBfQWhKWnc?oc=5",
+      "title": "BBVA to Bar Customers From Sharing Bank Passwords With AI Agents Starting February 24, 2027 - AI Weekly",
+      "published_at": "2026-12-26T07:58:04+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "BBVA to Bar Customers From Sharing Bank Passwords With AI Agents Starting February 24, 2027    AI Weekly",
+      "image": null
+    },
+    {
+      "id": "f54e6762df2489fb",
+      "source": "Google News / AI Weekly",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS2pPcnh4UVYwc3JEWEVubDdzYU1PQnVzWFIxcTZWbnpzYlNfcGZaRHNyNi14b2F0c1FmZjNKR1c5VlhrMmpZaXVTQ0NndDNHSXdIQmE5WVEzZjlvNV8zazRIbHZGb3h1dkZsOGpDNFVoZ2d5R1ViNzloWm9vVDU4eEltX1NsUlpJMTdQSQ?oc=5",
+      "title": "BBVA bars customers from sharing passwords with AI agents - AI Weekly",
+      "published_at": "2026-12-26T07:58:04+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "BBVA bars customers from sharing passwords with AI agents    AI Weekly",
+      "image": null
+    },
+    {
+      "id": "1344d4d25b560cbe",
+      "source": "Google News / Yellow Scene Magazine",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHNWR2FwdENKeFE1YVotc1BDdWFNVEU2ZXZnTEJzWHJDRGtRNm1sU0RoOG5MTU1Lb2doZ1QxUE5NTUw5dWJKZk9ZTFQtcUxtbHoteUpyVEgydkVvaEFSNWdKdEJtRUNVUFU5TTlkRGRuNm1DUEwzR2xiQW5VM2VGSTBlWGJmQQ?oc=5",
+      "title": "AI ‘newsroom’ coming to your town in Colorado? - Yellow Scene Magazine",
+      "published_at": "2026-12-26T07:42:53+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "AI ‘newsroom’ coming to your town in Colorado?    Yellow Scene Magazine",
+      "image": null
+    },
+    {
+      "id": "e10892875759bc3f",
+      "source": "Google News / CryptoRank",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSHlZdnhmODJ3NUpmU082YzdmcmZtaEhtYlZZdXNxN3R6VkFpaExEQ1BTSmJYekMtYkh0TGxmYk13NnY5X3Q5dXlCSVladG5pOWF0NFV1M3c3cGdJczJfWFBKTUo5bGxMU1cxak9YZmZUSlVJRXRQVHlHVTdEOU1aeHZzZENsRE1Lbk1hNElGNmRFeUFUNUJ2RQ?oc=5",
+      "title": "OpenAI vs. Anthropic: Which AI Model Offers Better Value? - CryptoRank",
+      "published_at": "2026-12-26T07:35:30+09:00",
+      "fetched_at": "2026-12-26T08:51:42+09:00",
+      "snippet": "OpenAI vs. Anthropic: Which AI Model Offers Better Value?    CryptoRank",
+      "image": null
+    },
+    {
+      "id": "accbaa63ff93a986",
+      "source": "Google News / NPR",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+      "title": "Faith leaders warn AI personhood would harm society - NPR",
+      "published_at": "2026-12-26T07:23:20+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "Faith leaders warn AI personhood would harm society    NPR",
+      "image": null
+    },
+    {
+      "id": "732e8448a215c1e0",
+      "source": "Google News / Magzter",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObUotWFF4NWNjV0lJdGo4NXRfbUNVSkZkZk1LQ0tVQmpaN0pVZG95bFBhZ1ZyNmg5UnRPenp5MVN3TUowTV91dnJ3Vmx4MHZTOThaQnlXNV94Z3Z6X0swdUJtUE1rbl81X25CMTlrdk1YUXpadWx3ZUswWnVYUXNoQzVWMHV1RHAxYTVrYnZySVNqRjRvVHhBQk9tYS0ydUFtWE54YVJpQWNDVEs3UDJmVUR4NG5pT2dVLTE2WjUyNV94RTQxT2pnSEd6MmZaZjFjTGNXTkxqSQ?oc=5",
+      "title": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation - Magzter",
+      "published_at": "2026-12-26T07:21:06+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation    Magzter",
+      "image": null
+    },
+    {
+      "id": "a48364d0ef02b93b",
+      "source": "Google News / Al Jazeera",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake? - Al Jazeera",
+      "published_at": "2026-12-26T07:19:48+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "Iran threatens US AI infrastructure if war resumes. What is at stake?    Al Jazeera",
+      "image": null
+    },
+    {
+      "id": "ac361ad9c62c9592",
+      "source": "Google News / Beinsure",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ2ppeVRZTVloLWEydG5ZNmt1X2hRY0x5Z1ZzQUZpTFc4TmxVRUw0NUltSTRheEdqdlI0bVVYT3BvR3h1Z1pjbmd0NjVwN0FaUFE2MGw4X0VYa3NwMktwT3pIT1FHX0c4MkYxTDQ1NlBjRzNOMFowUGtPMWtZOTkwV0Vnc1pzaldjVlE?oc=5",
+      "title": "AI startup Petrichor raised €2.6 mn in pre-seed funding - Beinsure",
+      "published_at": "2026-12-26T07:18:16+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "AI startup Petrichor raised €2.6 mn in pre-seed funding    Beinsure",
+      "image": null
+    },
+    {
+      "id": "063b4aea61bfcc99",
+      "source": "Google News / Newser",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUkZzSVNPLXpNaDJQWHJRZTgzUGNsU0RiUXVObm5vREZ0QVBET25FQTVmUHhsNTBYbFlnNU12TC1lMVVpWHNOd0ZkQTlVdlVCTURJWlRxLURESGUtc1I4aTFaQVdxNmNDREtubTlSNTRUeG9LSEZEdHBJNUpMcjNNT1hTaVdldw?oc=5",
+      "title": "AI Advances Push Toward Bitcoin Battle - Newser",
+      "published_at": "2026-12-26T07:17:00+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "AI Advances Push Toward Bitcoin Battle    Newser",
+      "image": null
+    },
+    {
+      "id": "ca1390088f8b069e",
+      "source": "Google News / Yahoo Finance",
+      "axis_hint": "hardware",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSV96UUpUbXlGejhkVzNlbnR4STh0MFFuQ1NlWm9Land4akRTQVFYNXdqZ2g1ZTBIbG55bkhBc0IyNUladS1US2hBa1dfRUVTdjZSN3YwYThIMUduSkFDcEYtdk9GUUtybG9SQ1NEUXQzZThHVEtVV2NUXzNWdDVMSEVGbGl2OHFnWXZzX01VNDZjOFpSRmZUbA?oc=5",
+      "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors? - Yahoo Finance",
+      "published_at": "2026-12-26T07:07:49+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?    Yahoo Finance",
+      "image": null
+    },
+    {
+      "id": "1985ce53d50c2c50",
+      "source": "Google News / FourWeekMBA",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHpieXRZc2UtLUI0OHk4ZUlOSFI1WnN3a1lrWEExZy10QmhjVU9sN2VGU09uVGNIajlEa3BNeE5MeVZKd3hpRmtpS0JmNHBFT2h3QWVuc0x0SzNLcU1IRmh6VHBkM2xoNHZObWxxaGU0TEFleE13ZVVNMUdnWnU3UUl4dHRnX2pnREE?oc=5",
+      "title": "SB Energy IPO on Hold: $5-7B Is 3-4% of $176B of Capex - FourWeekMBA",
+      "published_at": "2026-12-26T07:00:27+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "SB Energy IPO on Hold: $5-7B Is 3-4% of $176B of Capex    FourWeekMBA",
+      "image": null
+    },
+    {
+      "id": "ada550dbb8a9d1ae",
+      "source": "Google News / Fello AI",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pRU9OQXBqbnlKQUFZRGt1cW1Jb1hTT1pHOGZJLXVGWnZsbTlZYmRNYkVCUlFqU0x4bmpUeVJ1U0FfR1VZY0ctWUNCT3pBaWpFVmtwY1dHUWY?oc=5",
+      "title": "Gemini 4 Models Compared: Which One Do You Get? - Fello AI",
+      "published_at": "2026-12-26T06:58:50+09:00",
+      "fetched_at": "2026-12-26T08:51:43+09:00",
+      "snippet": "Gemini 4 Models Compared: Which One Do You Get?    Fello AI",
+      "image": null
+    },
+    {
+      "id": "3882f076e345dfd4",
+      "source": "Hacker News",
+      "axis_hint": "llm",
+      "url": "https://restofworld.org/2026/us-china-ai-race-safety",
+      "title": "The case against a zero-sum AI race",
+      "published_at": "2026-12-26T06:40:17+09:00",
+      "fetched_at": "2026-12-26T08:51:48+09:00",
+      "snippet": "",
+      "image": null
+    },
+    {
+      "id": "85a93166dc98b33d",
+      "source": "Google News / Coinpaper",
+      "axis_hint": "hardware",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbW5ObDdta1VSQXJ3YWdjU1Z3clRZeld2ZWV3Vnp2ZlROUHJMc3AxUEpuV3ZycG9EQWtZbEVtYkpMNjUxNjBRX2JaeVRlV0ZoQ3d1YWo1N21oUWVLc2FiY2hyR0NYS1cwdEVNbUd3QzB4YlhsSnVrdUVqa01jTWd3UTM1NmdIa3dXVWtHalViaW5aOHlD?oc=5",
+      "title": "Michael Burry Picks Broadcom as Its AI Chip Revenue Surges 245% - Coinpaper",
+      "published_at": "2026-12-26T06:33:43+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "Michael Burry Picks Broadcom as Its AI Chip Revenue Surges 245%    Coinpaper",
+      "image": null
+    },
+    {
+      "id": "ec203f2de740674d",
+      "source": "Google News / WESH",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFJTWWxDaEhQajBXWHVEV0I3aDZoaWVITllvZmhDMFQ4dzV3N3RVb1hLODROTWN0bVprZTVCR3dqblF1Mkpqb0N5dkQ0UjMwckhTcnBhRDZJVkFCamlfM3R5UnhUMTFRYmpleVN3V0szY1dhbzdfZEhnbmNjR0UwM1k2dGxib2ZCaDdIT015N29jTHJobVZvWlp2YmpISXNFRzBwcHhrTQ?oc=5",
+      "title": "Security expert says companies need to address AI threat as Orlando Health handles cyberattack - WESH",
+      "published_at": "2026-12-26T06:25:00+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "Security expert says companies need to address AI threat as Orlando Health handles cyberattack    WESH",
+      "image": null
+    },
+    {
+      "id": "eb60ad400e1ba874",
+      "source": "Google News / upi",
+      "axis_hint": "hardware",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGpIUXcyazV5aG9JYVR5RnZmUVJCN3ZFMk1WdnpOamp5M3BHQkhmMk16Nmo3S2pEZndWZ1pCVGtiNUtTMWs1UmVJWXBRSXJrV0s3clZwNUFjTE0teWJTMHllR3NMbWZQYVZzMTFJYnRNdXRBcXBUY2d0SGFCODFhUEh4bTlJdUVhaGNPam5NUldIVmZGVGE2dmVuc0xoaGlvaVdiM2dZRkhKd1pHRWhCQVJxRFhFZGvSAbwBQVVfeXFMTlBfY3Jmdmc5N01iTlRrdGhLamw0WjhYUUJCZXZDQnVhd0lsTjJERmFvM1MzYWoxTGRCLWNKbHR1RzJMZ01ZclYzcjFERVo4Z2FvQm9wcHp1Z1UyRmFRYWx3U0dDeW9Za2pXU3ZMa0g4SWFMU2czYVlqYXc3a0hLVlUtUkVhN1cxUlBsTkltQlZ5VzI3TUEzVWstUHJFRUFiUVBfekRPRmdIWU9DbGQtMkpTNmw1aGg4U3BSV2g?oc=5",
+      "title": "China again threatens retaliation if Trump signs chip export bill - upi",
+      "published_at": "2026-12-26T06:23:48+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "China again threatens retaliation if Trump signs chip export bill    upi",
+      "image": null
+    },
+    {
+      "id": "063031c84787fbdc",
+      "source": "Google News / Rolling Stone",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEpZNkRkWlFVWk5oeko2V2dyenRaNUszOERIblJWckVEYXBCNGt3SkZ2N1NMcG5sLTByNFdKb1BMa0RzQUlLLV9yV2JrZGRaazBSQXM1cm1PSDR3T2o0d0duQlRLdkZvM3BMQXVJTkkxV1VrcmFOaVVUVi1kQ0R1bjBHRENXSkNPVE9Vd2dZTjh5bVpGLVIwemVia2U3THdSRE53YUdCVE1lNWM?oc=5",
+      "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message - Rolling Stone",
+      "published_at": "2026-12-26T06:19:39+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "Pope Leo XIV Again Warns of AI in Christmas Day Message    Rolling Stone",
+      "image": null
+    },
+    {
+      "id": "b0baeacb45b2a1ba",
+      "source": "Google News / Yahoo Finance",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTGwzd1JrbzI5em9TYnJBR3dSTzRpWVFfTEczTjV4Rk5KYU9ySVRLZEhXcWp2eTcxWDZFd053cjhnNTdxd3VJa1RxeUhhQVd6eXBzbnNsRFZvLUc0ZFNlUDYyNkc0SDFFaExwdDR5NEVqcFE3LVpVNThjWkZyb2VwQm5zandETnJVUmJ4Y1VVcGNrTVh5c0FpcnhKdw?oc=5",
+      "title": "KKR Stock Leads This Private Credit Screen As AI Funding Demand Builds - Yahoo Finance",
+      "published_at": "2026-12-26T06:08:02+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "KKR Stock Leads This Private Credit Screen As AI Funding Demand Builds    Yahoo Finance",
+      "image": null
+    },
+    {
+      "id": "4d5319bc8bc90f6e",
+      "source": "Google News / Digg",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zenk4VjdPbHJIOTY0NmlYRnZBeXF1bUxVTzhVbUdlMXE5emtRV29wT0VrWG92UE9FNE84Qy1XRGN3dw?oc=5",
+      "title": "Meta researchers launch TastyBench to give AI research ideas a reality check - Digg",
+      "published_at": "2026-12-26T06:02:40+09:00",
+      "fetched_at": "2026-12-26T08:51:43+09:00",
+      "snippet": "Meta researchers launch TastyBench to give AI research ideas a reality check    Digg",
+      "image": null
+    },
+    {
+      "id": "2884d90759adac41",
+      "source": "Google News / Nasdaq",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUTE2c096N3JTREhQc3ZYbW5WLWFkNEdWSlBYWmZkNDdNUkFGMzRzV3d0MktlTHNyZkppaXo4TWpOWFdXZTZxMGVPY3ZuX21rMGJxZ05XMFBES0xZak5TcDE3R1g5NS0yUjh3Y3dfZUJNS3Z4enB0cm5PblNYclNzTnV4SmVfbmw4VkdiUnhjb2l2SDJ4VjA0emFSU3c3cEVBLTkwRHZHV1daUVlxd1lvN3phN0JEUQ?oc=5",
+      "title": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - Nasdaq",
+      "published_at": "2026-12-26T05:59:00+09:00",
+      "fetched_at": "2026-12-26T08:51:42+09:00",
+      "snippet": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.    Nasdaq",
+      "image": null
+    },
+    {
+      "id": "4d63644efaa5a512",
+      "source": "Google News / FOX13 Memphis",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU04zcWlPa3duUUNnOUtBendNMndXb2dPZ000aXZYU1JGREctTFNaOGx4TXBVdHVmS0Ryc284bEc5YU5jdEhrVk92SlkwVEJndTd1T3dvRnZpVmF0QmltZUQtRUVYcDJmam8zcGFtaHQ1YUQ2R2VVaFJ5SmNNV1pfTFZnZnFGUjFXOTJHd0ZUelI3NjBXb29zWklTR1NIQWRvT3RiVUZ0cV9xMGY2MnVBUXd4OFZ4dmhaZ1NQb1NtTF83S3NOYTZLcUxzVnk2ckl3UFE?oc=5",
+      "title": "AI can help manage your finances. Banks have concerns - FOX13 Memphis",
+      "published_at": "2026-12-26T05:53:00+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "AI can help manage your finances. Banks have concerns    FOX13 Memphis",
+      "image": null
+    },
+    {
+      "id": "9990c9035f212533",
+      "source": "Google News / Forbes",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeF8tQTdNVHVvUy1lSmVLYmctc3hiVUNGZ3lCVlJjX0Fsbm1PVE8zYWY3V2Y4d3Y4MDNOc0tEX0FKVk1BUG1Za3o4NDZMVjVaZE8xMF9LOG0xOEhmYnBOWlc2MUYxV3dYam50Y0hoZFhlNmktbmUtMFp6ajk5Y0V0enBuaVFBMVpnVnBleW96SHR4cmtEZF8yOUhXbkNoeGpIWDdlM3lfeldDM1U1OG9nWVp1S3E2YnRrVThmOThxWQ?oc=5",
+      "title": "Don't Blink! Three Ways AI Is Quietly Taking Money Out Of Your Pockets - Forbes",
+      "published_at": "2026-12-26T05:37:35+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "Don't Blink! Three Ways AI Is Quietly Taking Money Out Of Your Pockets    Forbes",
+      "image": null
+    },
+    {
+      "id": "988fae582d69c34f",
+      "source": "Google News / CEO Economy",
+      "axis_hint": "hardware",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcXhRTjZ6Qzdvak9Nbll2RGU2WGIzU2V1cUlvRU5oVlA2X1UtdklNTmRtdDlNQkszZjZseUxWMW96R2Z4MjV0alY3TExaR19ZU2s3QlZZMG1vbU54ZVVmM1FZVFg3M0w3MHlTUkNpdlNxclVhTTZKeGVuVl9wdjd0RlZDeS1wN2Q1ZEJ4OTFmekpqYXZxVUtMT1hMZ0xLUkxvMUI4?oc=5",
+      "title": "China weighs rare-earth export ban as Trump prepares to sign AI chip-export law - CEO Economy",
+      "published_at": "2026-12-26T05:36:27+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "China weighs rare-earth export ban as Trump prepares to sign AI chip-export law    CEO Economy",
+      "image": null
+    },
+    {
+      "id": "1f821fac201a6375",
+      "source": "Google News / Business Insider",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OZllLWUptLXU1OEgzT09lX3RPNUVLWXRJdjRob0JYb0pNZzZpSUFVbWFBS1NhWmhiYUxGRHJQUnVuZkN4bFdCM3N0aDU0WjlaRWt0VEFLTUZJSWRRbnF4cTFFSmt2SWExV3hMekZqa0c4Yl96blZ6ank4RU4?oc=5",
+      "title": "King Charles says AI shouldn't eclipse humanity in Christmas address - Business Insider",
+      "published_at": "2026-12-26T05:31:00+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "King Charles says AI shouldn't eclipse humanity in Christmas address    Business Insider",
+      "image": null
+    },
+    {
+      "id": "a4b555ec6ffbaf08",
+      "source": "Google News / CarBuzz",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaF93MTA5Tld1M3dzWEN3QjdpVVFDTXZqdkFTVGRsMlltcGlOV3ZxSWNzaHptYzBiNl9nVmpROHh2VGR0UlIxXzROYXRDTEJ3OVdKT1V2Z1FmUm04QklYRF9Ob0xvc1dmVjdHNHAyOHgzb2xNOEk5V1ZxQ3MyOEh0dA?oc=5",
+      "title": "Stunning One-Off W16 Mistral Revives One Of Bugatti's Most Iconic Emblems - CarBuzz",
+      "published_at": "2026-12-26T05:30:11+09:00",
+      "fetched_at": "2026-12-26T08:51:42+09:00",
+      "snippet": "Stunning One-Off W16 Mistral Revives One Of Bugatti's Most Iconic Emblems    CarBuzz",
+      "image": null
+    },
+    {
+      "id": "ff3712d6988f794f",
+      "source": "Google News / MarketWatch",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTnRJd3czNXpCT3BlRk1TREUzMVA5dFoySW5TX1o4OVgwaExSVXRsWGhGaEFJU0xRRnZGSTRpdHV3NWJrbWJjNWd0bGwxbWpIR21EVXliVHlzTmtlSU5Tdk1ZZ3UzTTJvQ1NRX29kdWdLQjV5TVgxV2dJX2tlYTNoSWE0aE5xdlN2VzJoWkZOTFhJUkZLZG1wQkEzM214UHprekxBNXA1WjhiSTlGdWFfWWt4dWZGX0x3aUJ5NUVUeGFfSklZVUQxdGFJQmU?oc=5",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? - MarketWatch",
+      "published_at": "2026-12-26T05:30:00+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?    MarketWatch",
+      "image": null
+    },
+    {
+      "id": "ab43f300809b5bbc",
+      "source": "Google News / NBC News",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTlfTVJyaFJ0dERaRXpTT2ZHeEFScDJYaWdNWE5DVkpFV2NiZGRwTDdsNnBwZEtFZVVZSzJpNDM5Mm9rVzMtR0dUS3JhYmdFM3RnczZMRjR4bkhGWGgyRnNWd2d5Y1hmVkhlMUhiLVRQb0FGVTY0SEJfMWRiYzcyUkppbFg1cW9IazFVNEtqVno2ZWhDYUxyVTR6MDkwS0c1ZmNrTGdrNVFZOVlDRFlaSldaZ0QzNnBh?oc=5",
+      "title": "King Charles calls for humanity amid the growth of AI in Christmas message - NBC News",
+      "published_at": "2026-12-26T05:24:15+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "King Charles calls for humanity amid the growth of AI in Christmas message    NBC News",
+      "image": null
+    },
+    {
+      "id": "918d8c09b484d062",
+      "source": "Google News / Yahoo Finance",
+      "axis_hint": "hardware",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
+      "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report - Yahoo Finance",
+      "published_at": "2026-12-26T05:09:45+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report    Yahoo Finance",
+      "image": null
+    },
+    {
+      "id": "8410e9e67981a395",
+      "source": "Google News / Bryan College Station Eagle",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV0ZCelJpazA5QlNaS3VMZTd6bXZJNE5yTlk1M0tEQVNwOElxVFVzMU1oRjNoZEJPYmZYYlJrUHJTaDAyU2JDNGdCQkF4Vmk0TzBNMW9sVHhXVWZfM2ZFTE5ET3ZZdDhwSHFwMkxUZm5EWEp5bml3WVE5eEo3QjVIdkFQczhQVGVVT3VYRQ?oc=5",
+      "title": "AI regulation - Bryan College Station Eagle",
+      "published_at": "2026-12-26T05:07:35+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "AI regulation    Bryan College Station Eagle",
+      "image": null
+    },
+    {
+      "id": "7b24de20190c8e77",
+      "source": "Google News / shattered.io",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5",
+      "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens - shattered.io",
+      "published_at": "2026-12-26T05:01:16+09:00",
+      "fetched_at": "2026-12-26T08:51:42+09:00",
+      "snippet": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens    shattered.io",
+      "image": null
+    },
+    {
+      "id": "ed76c0b96ecda009",
+      "source": "Hacker News",
+      "axis_hint": "llm",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "published_at": "2026-12-26T04:58:31+09:00",
+      "fetched_at": "2026-12-26T08:51:46+09:00",
+      "snippet": "",
+      "image": null
+    },
+    {
+      "id": "9c60c96cd37ad9e1",
+      "source": "Google News / Mashable",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
+      "title": "Pope Leo XIV warns of AI risks in Christmas Day message - Mashable",
+      "published_at": "2026-12-26T04:52:55+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "Pope Leo XIV warns of AI risks in Christmas Day message    Mashable",
+      "image": null
+    },
+    {
+      "id": "0ab7cfd37df3165f",
+      "source": "Hacker News",
+      "axis_hint": "llm",
+      "url": "https://warman.life/blog/2026-12-25-private-ai-homelab",
+      "title": "Building a Private AI Homelab",
+      "published_at": "2026-12-26T04:46:29+09:00",
+      "fetched_at": "2026-12-26T08:51:48+09:00",
+      "snippet": "",
+      "image": null
+    },
+    {
+      "id": "10f1a0bf5879217a",
+      "source": "Hacker News",
+      "axis_hint": "llm",
+      "url": "https://news.ycombinator.com/item?id=51053043",
+      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "published_at": "2026-12-26T04:42:37+09:00",
+      "fetched_at": "2026-12-26T08:51:47+09:00",
+      "snippet": "",
+      "image": null
+    },
     {
       "id": "b80d7ff4e075a644",
       "source": "Google News / CBS News",
@@ -55,6 +484,17 @@
       "published_at": "2026-12-26T04:08:55+09:00",
       "fetched_at": "2026-12-26T04:42:41+09:00",
       "snippet": "3 Semiconductor Stocks to Watch as US China Chip Export Rules Tighten    Yahoo Finance",
+      "image": null
+    },
+    {
+      "id": "df93a72e7bb49673",
+      "source": "Google News / The Ritz Herald",
+      "axis_hint": "hardware",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNW8yMnpVVk9FRFpkbkRNUDhpVU05djEweHFJZHZEUGFFR1hYSG1HZHJERzRJdjNNczJpb0JFX1FEV0VHbWFOWFJydXVxQXpHREt0QmdwejZXMmg4STdDNjlOTUhsSE5EbU80VkI5MmM1VXJRbnoyZ2JXUmZkSXR6amZoX0JUc3dOa1FaRnJJQkdOMUtXM2c1VURHLVVXc2c?oc=5",
+      "title": "Trump Says He Will Sign Bipartisan Bill Tightening AI Chip Export Controls - The Ritz Herald",
+      "published_at": "2026-12-26T04:01:04+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "Trump Says He Will Sign Bipartisan Bill Tightening AI Chip Export Controls    The Ritz Herald",
       "image": null
     },
     {
@@ -212,6 +652,17 @@
       "image": null
     },
     {
+      "id": "b78286c526275703",
+      "source": "Google News / Fello AI",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FV2V6Qm5OTXQ2U2JuVVc2dzM1YzZybWN6LVQ1MS03NWgzcEpjbEdITUZVYUI2Z2UxUmREcWtMSWlWSmw5bF84S19IZnhNSW41cFdpTjJYdlRzMng5OFJibS1OTlBHNGpicTdfSmxqTFA?oc=5",
+      "title": "Codex Computer Use on Mac: April Launch to Today - Fello AI",
+      "published_at": "2026-12-26T03:22:14+09:00",
+      "fetched_at": "2026-12-26T08:51:43+09:00",
+      "snippet": "Codex Computer Use on Mac: April Launch to Today    Fello AI",
+      "image": null
+    },
+    {
       "id": "8502acd50cf7719b",
       "source": "Google News / The Next Web",
       "axis_hint": "llm",
@@ -231,6 +682,39 @@
       "published_at": "2026-12-26T03:19:22+09:00",
       "fetched_at": "2026-12-26T04:42:43+09:00",
       "snippet": "Experts warn of pitfalls of using AI for financial advice    NewsNation",
+      "image": null
+    },
+    {
+      "id": "052e6e11ac73ebc5",
+      "source": "Google News / Financial Times",
+      "axis_hint": "hardware",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGNOb253V05wTjdCek1DMHVQRzVwQTJ3SmVPZlpoMXA3dWRlcjJTVUxjaTR6NnIyd1FRSHhaWU1ZbE0zVF9VS2FVb1BNcTZxWkpVakpXRWEwTVVjcFBBT18tbWI3R3V5Zm9nTnF4RXFacENMemg1Qi13YXZtcjVPRUE1cTQ?oc=5",
+      "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China - Financial Times",
+      "published_at": "2026-12-26T03:18:55+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "US chip controls would cause ‘massive shocks’ to supply chains, warns China    Financial Times",
+      "image": null
+    },
+    {
+      "id": "b304e11827e4908c",
+      "source": "Google News / shattered.io",
+      "axis_hint": "media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wWWJVWVI5U2VOenhzcnQ3ejJEbUNxTGhTODJWT09jYlZxTm1lLU5WbGt3d3N5WDJ1Y3FBVUg1ZGZhWWtkTEgyNXFGN2lxdjVtaHJ1VmVXSGZlQkU?oc=5",
+      "title": "What Is Meta Muse Video 2 and How Do You Use It? - shattered.io",
+      "published_at": "2026-12-26T03:16:25+09:00",
+      "fetched_at": "2026-12-26T08:51:43+09:00",
+      "snippet": "What Is Meta Muse Video 2 and How Do You Use It?    shattered.io",
+      "image": null
+    },
+    {
+      "id": "efc4ff7c4d3a1d2d",
+      "source": "Google News / The Motley Fool",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHQ0NEdaaEcxaFpabmFlOHlzVkRYcW1QLU9jTzJLbmV3OUFLTFFYSUlOVXBJa3piV0M1ckZRaElDZ1h0Rlhqdmt2bno4VHctemNRS3RaUDNlQlUtMEpFaW92UTFoM2R1YWp4QUYyektkcEU0RnJYSWJFbU1aZjZ6U2NfMnVESmZzNGZIRFVQcnpPYnRkMF9NX1YzQnlFLVR3ZkNIcVFraS1KYWQ4RXZaVzAzR1JnS3ZScnhZZGNDMWtFeDVLMVlYdEJ3MzNTQQ?oc=5",
+      "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight - The Motley Fool",
+      "published_at": "2026-12-26T03:15:02+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight    The Motley Fool",
       "image": null
     },
     {
@@ -330,6 +814,17 @@
       "published_at": "2026-12-26T02:35:19+09:00",
       "fetched_at": "2026-12-26T04:42:44+09:00",
       "snippet": "",
+      "image": null
+    },
+    {
+      "id": "aee63eedfe936a0a",
+      "source": "Google News / BigGo Finance",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xNjAzM2NFcGV5d0VBLU9LVHQ5ZGllU3dJMzVENGFDblZmeXRCeGJxN0VQc1BhSEtWR0t1N2JkaUF4NzQyYlBZRWVDRXV2TWNyQ3A0aWhuSTQ1ODZKRG1hT0Jic2s2U09QYlhZOUxVZTk0Q0lRVUE?oc=5",
+      "title": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal - BigGo Finance",
+      "published_at": "2026-12-26T02:35:00+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal    BigGo Finance",
       "image": null
     },
     {
@@ -520,6 +1015,17 @@
       "image": null
     },
     {
+      "id": "f540f0c568a18768",
+      "source": "Google News / Mashable",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+      "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+      "published_at": "2026-12-26T01:54:36+09:00",
+      "fetched_at": "2026-12-26T08:51:42+09:00",
+      "snippet": "OpenAI releases AI agent wedding photos and investigation findings    Mashable",
+      "image": null
+    },
+    {
       "id": "88317d621a50d76a",
       "source": "Google News / The Good Men Project",
       "axis_hint": "media",
@@ -641,6 +1147,17 @@
       "image": null
     },
     {
+      "id": "17f037505c973edb",
+      "source": "Google News / Startup Fortune",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVJGY2dvZmhXdThtdG9rVHhJOUJub18tR19zVWdtZzZDRWgxTnl0V09LZERBQzRuS0NqV1pGVFdyWkpiN0hqNWllR25IeFM1N1BCc1AzVzhzdWlFRlRRYWlWN0N1bmNSbjA2VHlGT2tTQWFaVTBFeUVvYkFjRVYzZ2tuVVZvMnc2TmxWazhn?oc=5",
+      "title": "Moonshot AI Hong Kong IPO investor dispute settlement - Startup Fortune",
+      "published_at": "2026-12-26T01:36:12+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "Moonshot AI Hong Kong IPO investor dispute settlement    Startup Fortune",
+      "image": null
+    },
+    {
       "id": "d6f8b52ee22b0e0f",
       "source": "Google News / FourWeekMBA",
       "axis_hint": "capital",
@@ -682,6 +1199,17 @@
       "published_at": "2026-12-26T01:13:46+09:00",
       "fetched_at": "2026-12-26T04:42:43+09:00",
       "snippet": "Suspected AI hack compromises data of 860,000 travellers to South Korea    Al Jazeera",
+      "image": null
+    },
+    {
+      "id": "9ad1683fff6131dc",
+      "source": "Google News / New Castle News",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRXpZcWUzdEF6c2d4TWFPWTFhWkNyNkZwNWdIYnVvSzQ0VTQ5MFZBTVZ4b3ZQeGVyMFA3aXZNdThFaDFTR2o4dUtsZFZhanlCOFYwQ011S25keU5LbjZuWU51SWNvaDVYN0RTSVpzMkZYVE5sY2xJM3pVQkFYMzNzWlV1OThXcnVxcVdQdkFYa2lFNXpmcVZIbXl3MDdOZ2FlZWwtalBXQU1UTnlQTzg3WVJlaV9BZW14bUhvX1JXaWhSdldyMGxYbTJ1d1paM3NtRzZKNEd6UjhlRFFXTVh3VGNuODctUlZiWXEzMmliSXlDRW52QWg2WVE5aXI?oc=5",
+      "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here's what to know - New Castle News",
+      "published_at": "2026-12-26T01:13:13+09:00",
+      "fetched_at": "2026-12-26T08:51:42+09:00",
+      "snippet": "An OpenAI model took it upon itself to write poems and plan a wedding. Here's what to know    New Castle News",
       "image": null
     },
     {
@@ -1136,6 +1664,17 @@
       "image": null
     },
     {
+      "id": "5bd6070131c65eee",
+      "source": "Google News / AI Funding Tracker",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WcV8zNjhkM2wtSVhFRUZmWXRmRGJ6Q2Z2dHVkbDVSMjlOdkVseGplVkdZby1icmstcUdhVUd2eTJGOTZjdFpqWHBSMUJiRzA3MEJ6bVVveGktYzVWRDJ0TmZn?oc=5",
+      "title": "Akerf Robotics Funding: Seed Round Worth Tens of Millions of Yuan for Wall-Climbing Robots - AI Funding Tracker",
+      "published_at": "2026-12-25T22:30:41+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "Akerf Robotics Funding: Seed Round Worth Tens of Millions of Yuan for Wall-Climbing Robots    AI Funding Tracker",
+      "image": null
+    },
+    {
       "id": "feef70e98d4beb83",
       "source": "Google News / The Independent",
       "axis_hint": "hardware",
@@ -1400,6 +1939,17 @@
       "image": null
     },
     {
+      "id": "8141a5396b8a78fd",
+      "source": "Google News / AI Weekly",
+      "axis_hint": "media",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS3ZhQUpNZDgyNUFjVksxTzFNc1ZDWlZkT3pENGFGUE1KbFRqek5vQ0dDZXBmWWhKRDNUNEk2MGVvZlVPUWR6clFrVXBHSWFnanJYMnloV3N3UHRvU2NqMVFOcWxJNm5YbVdESE8tOGRnR1FKX1FxUmo3eGFLQjNzVEVxQTV3ck9rTFJDQi1zQVZlU2RH?oc=5",
+      "title": "Westlake's World2Code reverses video into executable code worlds - AI Weekly",
+      "published_at": "2026-12-25T21:27:49+09:00",
+      "fetched_at": "2026-12-26T08:51:43+09:00",
+      "snippet": "Westlake's World2Code reverses video into executable code worlds    AI Weekly",
+      "image": null
+    },
+    {
       "id": "beae76bf1354cc4b",
       "source": "Google News / Yahoo Finance",
       "axis_hint": "llm",
@@ -1408,6 +1958,17 @@
       "published_at": "2026-12-25T21:18:28+09:00",
       "fetched_at": "2026-12-25T22:31:08+09:00",
       "snippet": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It    Yahoo Finance",
+      "image": null
+    },
+    {
+      "id": "f6c594629dd7e516",
+      "source": "Google News / ABC News - Breaking News, Latest News and Videos",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDhyc1pzZWlvSTdNclRSTW9GNVZGTmJIX0FVVGZiaXJIUDcya2FndFlKaVlYLUhLUm9tcTh3NzJrU0twdE5OQUZZdGFfOGR3ZE54SEMtQjByNTZ2R2g3VUtRQ2hCOXl5ajNJeHppeFpaZTl3SFNRdTVhelZTQ3FrdW9CYjQ3a1FGZFRhSEV2X0QzSUgxYjdhZmtxUUFfWm80Sm84QTdLeV9RSTBkZ3RZ0gG0AUFVX3lxTE0tSFhrbWdWZ2JyREROWmk4amVpeXRWVDVwSklwSHNNc0NGa1NVWjg0bTZ2T3U3RFZsLTYxYktlQU9CdTFtVUVvVFpMNmZhNENxUkRCemdmczllVEVXdlR6S0VfUGl1N09lTnJBWjJEWkptd2VHZDZ4LUJaRTNtZmkzZW9Pc0pVUlFpZTdRZDFQUy1CSkxwZzZ0d3ZJQWs4MDJSbDVFNGR4OHNwWE9CLWJTdEI2SQ?oc=5",
+      "title": "Bill Gates diagnoses problems with AI, but an expert questions his prescription - ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-25T21:13:30+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "Bill Gates diagnoses problems with AI, but an expert questions his prescription    ABC News - Breaking News, Latest News and Videos",
       "image": null
     },
     {
@@ -1452,6 +2013,17 @@
       "published_at": "2026-12-25T21:05:57+09:00",
       "fetched_at": "2026-12-25T22:31:08+09:00",
       "snippet": "Agent-Venus Release Targets Safer AI Agents    remio",
+      "image": null
+    },
+    {
+      "id": "3db63f0d04bdb57e",
+      "source": "Google News / ABC News - Breaking News, Latest News and Videos",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanlhb3luTWNPUUpYbzhHV2tQdUF1dEVhN3d5VDJZdGwzRU1fT1Nsb2ZrNjRNeHNiem1HNTZaSzdQcU80MTVwSE44a0pvR1J3eTZIRG0yRjhnSWdVVjJuek1qTDVIOVAwTDZRRXlPR25xUU83NWkyd2swVWFsbE5ELVYyNzFCU1RETWY2S21pVlNBYVEw0gGaAUFVX3lxTE5qYlFleHFIUHFxbnkxTDVvZmx5RmI5SHRCY1Bnc0wxejY5emRkd2RsWDA4WUNndklFbG1qVzBBRkdreUtGZ0VLc3hlNWVHc3d1NHdiUzRKZkhNczhTZTBBSXdzZlZGM2ZTbndUaFlob0R4Q2pQT0t0aXlUTnhfYnJPQkRNWlVGOG80U240NHR1U3hnSVpCN0Y4QVE?oc=5",
+      "title": "Trump says AI leaders signed a 'constitution' to police themselves - ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-25T21:05:40+09:00",
+      "fetched_at": "2026-12-26T08:51:45+09:00",
+      "snippet": "Trump says AI leaders signed a 'constitution' to police themselves    ABC News - Breaking News, Latest News and Videos",
       "image": null
     },
     {
@@ -1573,6 +2145,17 @@
       "published_at": "2026-12-25T20:56:52+09:00",
       "fetched_at": "2026-12-25T22:31:08+09:00",
       "snippet": "Ilya Sutskever’s SSI reportedly files for AI trademarks. Hold the launch party.    Digg",
+      "image": null
+    },
+    {
+      "id": "08654fe0a9df0768",
+      "source": "Google News / The Hype Magazine",
+      "axis_hint": "media",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMkJScDljeE9EaU1JSEFuWXpsZmNTaVh4TEZUUXBXMWgtNEZONWJtTjU3NlM3ZHlWTHZhcGtHUjhBMmV5VGMwUXhnZGhDdVUyN2RCT1QxZ29INVZNMThwNktvbHhxN2xHMjl6cWdvOE95SE5OSHp5alhvRm9mZFBEbUE3cU11bkdMYXItc3pXR0FNM28xTUZ2TXFLcnI0N1UtOXRYZjJVd2tBS2ZpbWdDMUdvZ3VMVlIzTjBSZnpTZE0tTzV5V2Y2aQ?oc=5",
+      "title": "From Snapshot to Studio Portrait: A Practical Guide to Writing Better AI Photo Prompts - The Hype Magazine",
+      "published_at": "2026-12-25T20:55:55+09:00",
+      "fetched_at": "2026-12-26T08:51:43+09:00",
+      "snippet": "From Snapshot to Studio Portrait: A Practical Guide to Writing Better AI Photo Prompts    The Hype Magazine",
       "image": null
     },
     {
@@ -1727,6 +2310,17 @@
       "published_at": "2026-12-25T20:18:12+09:00",
       "fetched_at": "2026-12-25T22:31:10+09:00",
       "snippet": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI    CNN",
+      "image": null
+    },
+    {
+      "id": "f22c50e3901aeede",
+      "source": "Google News / Forbes Middle East",
+      "axis_hint": "hardware",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOVUdfN1VxeVMxRWtqckRrU0VzZUpMMk5YVWhlRmo3dWhJbEpvRkwtcTNkaHZwMEVmVU1vSUtFLXBwRDFvZWpFVThVNGlSOVZlVlp0Z0hTQnluaEF2N2FTZ2Q2MDZqc3U1aE9hSE1sbTZ6THVsdDZjNlNBajdHd1l1OWw2NktPdEdYVWNmc3dnVEt1NkZYTlZvWHp4VmVVWDV5d1JQaWZ5b21ReU00bmw2TFg4VzJMOTF5STdfVHg5Ql9mcHlab0wweFl1cExtWGZOSUVvSHR5LUJVbEI0MW9xRXJ1Wk12aWdZNUpDRWJFTW1mVXJlMnJaSU85aHNkZmdPQUZyOEdveWhyMmUtZ2VOWA?oc=5",
+      "title": "Trump Reportedly Will Sign AI Chip Control Bill Despite Reservations—As Congress Plans Much More Action - Forbes Middle East",
+      "published_at": "2026-12-25T20:11:25+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "Trump Reportedly Will Sign AI Chip Control Bill Despite Reservations—As Congress Plans Much More Action    Forbes Middle East",
       "image": null
     },
     {
@@ -1936,6 +2530,17 @@
       "published_at": "2026-12-25T19:29:00+09:00",
       "fetched_at": "2026-12-25T22:31:10+09:00",
       "snippet": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street    Nasdaq",
+      "image": null
+    },
+    {
+      "id": "b74366f2dfbf72e6",
+      "source": "Google News / ABC News - Breaking News, Latest News and Videos",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYlk3cFJkWnNMMHloVFZSQ2pIelpHUWxJbndOeWdiUVcxdXBncjcxdmU3cEUtczJBSV82MUc0LTFRdkJ4NmZpZmZUMUdmU1NJc3hMSlRUSU43RW5VN1pjVzJqSm83OWZiakt4TTQ0bHgwR0hYVkJUaTB1QUlnRUxFQzB1YngzOVoxS0pOYkFzUHpHQVFvcHN1SjFVONIBoAFBVV95cUxOSmg3TE42d3BRemlRWXU4al9ZU0p5eEtCeE4yNzNiaE1oTDB5MHZBMDVDNTUxUjl0dzdma2VWcDkyTUNMRnJoNlJobXNLU0t6NUdXbXNkMWdUa2NDUk4xZ2loSjY2TURtTXkxMTNtd3ptU1VUemYyVG93QWt1ZkNvdEp1aDQ4UVY5RDRwUXRSRGZsdmNJalpyeHVBRkxpbW1v?oc=5",
+      "title": "OpenAI CEO Sam Altman's home struck by gunfire, days after Molotov cocktail attack: Police - ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-25T19:25:28+09:00",
+      "fetched_at": "2026-12-26T08:51:42+09:00",
+      "snippet": "OpenAI CEO Sam Altman's home struck by gunfire, days after Molotov cocktail attack: Police    ABC News - Breaking News, Latest News and Videos",
       "image": null
     },
     {
@@ -2277,6 +2882,17 @@
       "published_at": "2026-12-25T18:05:00+09:00",
       "fetched_at": "2026-12-26T04:42:41+09:00",
       "snippet": "OpenAI Adds Sound Generation Models to ChatGPT and Codex, Synthesizing Sound Effects, BGM, and Dialogue in One Go    BigGo Finance",
+      "image": null
+    },
+    {
+      "id": "a04c601af3672d1f",
+      "source": "Google News / Tech Funding News",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU0tlSV9TQ0VhckZTbWczNnFrMktYQnpjQmlBUEJkNENpWXFYMzJ5eEVOUlFKUk82d2c0ZGhGZlFTbnBVcUlnZ1A1VUdObzY3MWFRTGppUUVESnRRYURYa1NWVE84T3lvdk5Gbl9kYUoxZkd1alMwNjNUek1oX0hoMmNuLVFvaFgzV2VfVGlmSE5Gbm9LWWdWbWNwQzdjbXlTV2Rzb093V1M0WFpWZ0h5WnBBU2JHdw?oc=5",
+      "title": "Which US AI companies raised the most in 2026? OpenAI, Anthropic, SpaceXAI and Waymo lead - Tech Funding News",
+      "published_at": "2026-12-25T18:04:00+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "Which US AI companies raised the most in 2026? OpenAI, Anthropic, SpaceXAI and Waymo lead    Tech Funding News",
       "image": null
     },
     {
@@ -2676,6 +3292,17 @@
       "image": null
     },
     {
+      "id": "fb0ca8c86f6e3fad",
+      "source": "Google News / ETLegalWorld",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRXVnajFGWUNRS2dPc3ZHMGNCZ2JoQUszbjNna2FYQ1hHTlFoT25Mb3F4ZWZTV2djal85aWtiRV9qMmF2N2hBTDlsN1B0M1p5OEhwWjVUdXFEVlAyT2JTLVlUeDMxSG5qcUhlOS1BclN6OTA4S2tXVU9wazdmWVNpREpISGdfU1JpUkFOWXB6dzBSV2ZuOGhzUGNJZFQwWHl2aWFjM3ZJUlgzX0dYcHdldkVVUThRUUpJcGVGTm5pTVhrai0zSktnZ0djSzBsN3lWNnlJTUZkbS1WRnPSAeABQVVfeXFMUFk2WHAtZ2hFM2NDQzJuSnNSS0dieWdEVmlJMGk1c1ZEQzV4bE1Eekk4bzloUzMzZF8wTHNZV1lBdi1JNGh5YXZxXzhXeGRsVmM1SWFpM0lWNXlpd0xHNVRkald6RXZCTTQwMGVOUnEtdV9zaUxINzNUZWVGMW84aTgzME4tNzJncF9oZVNKUVFuUE5BbU5sekhYSU10ZkluVXZMRGtMRGRXeFFWcXpuMFRBcC1nbFdGT0FYaVZRVm5xS1FXN3ItakQwbnBJR3NZb0gyTC1MUldPLXMtMVlBZ2w?oc=5",
+      "title": "FTX lawyer denies AI use, says co-counsel prepared disputed court filing - ETLegalWorld",
+      "published_at": "2026-12-25T16:07:30+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "FTX lawyer denies AI use, says co-counsel prepared disputed court filing    ETLegalWorld",
+      "image": null
+    },
+    {
       "id": "d3bed194deaf5ca3",
       "source": "Google News / CounterPunch.org",
       "axis_hint": "capital",
@@ -2841,6 +3468,17 @@
       "image": null
     },
     {
+      "id": "6e8aec96eb301aea",
+      "source": "Google News / Emergent",
+      "axis_hint": "media",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iMlZZdGI0RW5KVjVmc24yNUdJYWJHVmo1X3NGR0YxanVqRVhHMFNncmtlelQ3R0NGNTdUam50Z2o3LThvSlR4U2lrNGNQZHNXNlN3eGxuZXdiTlFmNG9BcFJVVWRMazEzRnUyd1JtbkxVTEJVSzE0?oc=5",
+      "title": "MoRA-World Paper Reports Robot Success Rising From 18% to 66% - Emergent",
+      "published_at": "2026-12-25T14:52:22+09:00",
+      "fetched_at": "2026-12-26T08:51:43+09:00",
+      "snippet": "MoRA-World Paper Reports Robot Success Rising From 18% to 66%    Emergent",
+      "image": null
+    },
+    {
       "id": "34c4d6fc31b77f60",
       "source": "Google News / Emergent",
       "axis_hint": "media",
@@ -2882,6 +3520,17 @@
       "published_at": "2026-12-25T14:30:00+09:00",
       "fetched_at": "2026-12-25T14:43:46+09:00",
       "snippet": "If an AI agent transfers money, shares personal data or makes decisions without permission, who is legall    The Times of India",
+      "image": null
+    },
+    {
+      "id": "8add5a891085a9c7",
+      "source": "Google News / The Hindu",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQmR4YXc4bXhadHZ5RlBRTV9nUHlGRndDZnI3OWVaRTRwWGI4bXpBTExTa3dVd29ZeDZaYlZPUTdfQjUwMzgtQVR6MWlaU2xTY0RrUGJOVUVTNFZ2akYtRGRISFdtVFhCTVl3RTF4amtJNmJ0VWdSZUFfRjkxZjF5UWtSZm14TV9NNEx4emVta2F0SmRoZTljZVRhZ3NGb2FBbWlOeVVIUTkwQjliR3lUcC1PVU9keGZkd2FrWkxiUUpBS08wdlVNaURWakh3M3piZXBnVXFkTGhCZ9IB4AFBVV95cUxNWnI0N21XbjYwTDF1NE9RNDNHcERWNGFvTllHSFRON2JzbzFjbnlvTk94M0c1RjBXNG5wOGt5OU9qQ0xDUlF5UmpWRXdVbE53SzJnNmc0TWUweHB3ZXRYOTY4QlJJVEVCc1M2U3ZGS082OThUdm45WVhxZ25SMHBLbG05UUdKZEw5Tk8tOWpNMUYwa1luQnN4cF85V2hQM051cjQ0eGZXdHBqZnBPN1RfSjFrZHByNDIzdDdxRURMTUJOVVFSUEF0SjY2VXBrYlNPLWppWHpxVWR6bnY3aVlXZQ?oc=5",
+      "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight - The Hindu",
+      "published_at": "2026-12-25T14:20:11+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight    The Hindu",
       "image": null
     },
     {
@@ -3003,6 +3652,17 @@
       "published_at": "2026-12-25T13:56:49+09:00",
       "fetched_at": "2026-12-25T14:43:46+09:00",
       "snippet": "SoftBank Pauses SB Energy IPO Behind $500B Ohio Buildout    AI Weekly",
+      "image": null
+    },
+    {
+      "id": "2f454d8456f369b8",
+      "source": "Google News / Emergent",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVThkanhoNEktem1BaG9zd3JyNnJzNDBsTlJ5NnVYcGZaaGIzQ0ZpMFpucTh2WktrNGtwRm96MFpuWUdRd091NE44OE5sT1p4NEktaUNwd1VHY0RQYXdtNzBIYUlKTktuc21hNUxJZE16LUNjMWhpX1JqMElRRnFpQjVKV2xscXJ6VjI0?oc=5",
+      "title": "Organizational AGI Paper Targets Self-Evolving Agent Teams - Emergent",
+      "published_at": "2026-12-25T13:48:12+09:00",
+      "fetched_at": "2026-12-26T08:51:43+09:00",
+      "snippet": "Organizational AGI Paper Targets Self-Evolving Agent Teams    Emergent",
       "image": null
     },
     {
@@ -3157,6 +3817,17 @@
       "published_at": "2026-12-25T12:50:58+09:00",
       "fetched_at": "2026-12-26T04:42:42+09:00",
       "snippet": "SoftBank puts SB Energy IPO on ice, testing $500 billion Ohio AI bet, Bloomberg reports    Digg",
+      "image": null
+    },
+    {
+      "id": "cfee173b82133c7f",
+      "source": "Google News / Swarajya",
+      "axis_hint": "capital",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVDZycndfZml3UUtXNV9PSTl6RzVMNnJyZ1R1YVVaNjlYN2JSTjItWkNnNWVxOVY5Zm9xbmEzcldvLWptd0l0VkZqMFFoZnV0UHg4VUN6MFRwTjFKdkQybC04YzVKMzdZSi1yelhmWVlvQk13em5lVnR1aGtNa2w1OVRPWGdING8tX1lxT2l1SzJxSGFXQ1FoSTBsWTlxVDZESno2MmZqUE4xQ1dNZ1VHSUlHNDEzY3JUZUk1VUZsb3p0bm90bXRJcnZyeHB0Nk1EXzVWeWxaVGRtUdIB6gFBVV95cUxNY1FUNzZ2R2hYVHJnd1F3N09kZEs2b0ZGMi1mb2R3MkNYaW5rOVItcTZudVd4bVY3MkdjeUJrNWVTM1A2X3VqSmRsNFVYS2Vfa1drdGhJN3NTQzJhb1J1UFlNN2d1YUttenBSTGhveU9YTmplb25GdldXUHU0OXZoa1pvODFwMVFCaU1VZHpaYkZ0OFlBWE5iVzVEZ2hYdVNkLVgxWGR2aG5VdUhLQjhlZzN2MDk2UFp1TWtQOTNoU1FhdHNpYmxVdzFsazN0ZXZVVF8tYjZneU1iLW50bV83N3RXbVBVRUZqMWc?oc=5",
+      "title": "From AI To Robotics And Space Tech, Centre Approves Rs 1,214 Crore In Funding For 23 Indigenous Technology Projects - Swarajya",
+      "published_at": "2026-12-25T12:48:29+09:00",
+      "fetched_at": "2026-12-26T08:51:44+09:00",
+      "snippet": "From AI To Robotics And Space Tech, Centre Approves Rs 1,214 Crore In Funding For 23 Indigenous Technology Projects    Swarajya",
       "image": null
     },
     {
@@ -3476,6 +4147,17 @@
       "published_at": "2026-12-25T09:37:05+09:00",
       "fetched_at": "2026-12-25T14:43:44+09:00",
       "snippet": "ACT-1 Tops 30 Models on SalesBench at 1/29th the Cost    shattered.io",
+      "image": null
+    },
+    {
+      "id": "7183f2720c05c118",
+      "source": "Google News / Arageek",
+      "axis_hint": "llm",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemh0M3R4MnF2M3JKZkFMelpMY2Q5LXZBSUMyWTFtUUNpSkJyQ2thaWRyMXhucGFBb0ZMOTU5U1JLQzg1dm44ZHE5MjJJT1RyZmVHQnkyeVF6ZTVIN3FoQkE2dlFxQ3ZmQzY1b3ZlOGxKNnAwRVpTeWFlSWVqN1ZRRHVrRXhjVDFFc3RHdGZkaG1XaWNuNWQ4eVduZW9mSVhxRDV1T21ZY1hEclNT?oc=5",
+      "title": "Mathematicians call for boycott of Anthropic researcher over obfuscated AI proofs - Arageek",
+      "published_at": "2026-12-25T09:33:04+09:00",
+      "fetched_at": "2026-12-26T08:51:43+09:00",
+      "snippet": "Mathematicians call for boycott of Anthropic researcher over obfuscated AI proofs    Arageek",
       "image": null
     },
     {
@@ -8833,820 +9515,6 @@
       "published_at": "2026-12-24T08:55:00+09:00",
       "fetched_at": "2026-12-24T17:41:04+09:00",
       "snippet": "Sam Altman Proposes Five Principles for AI Regulation: A Federal Agency and a Cap on AI Intelligence    BigGo Finance",
-      "image": null
-    },
-    {
-      "id": "67862825a2af43ed",
-      "source": "Google News / Global South Opportunities",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vWmZZWWp0RXIySFNGQTRLY1Nxb0taSVA3akk3cmR2V0ptZ3ZkdkYzMW5ZQlhCLURwaHY5Vl9sY1pnRGNDb05Kb0M1RV9oWmFsb1lvUnJPTG5FV3hsXzA4VnhJd0pVN0ZpTVlJajUwZw?oc=5",
-      "title": "Biswas Family Foundation Fast Grants 2026: AI and Health Research Funding up to $100,000 for Innovative Scientists - Global South Opportunities",
-      "published_at": "2026-12-24T08:47:14+09:00",
-      "fetched_at": "2026-12-24T17:41:04+09:00",
-      "snippet": "Biswas Family Foundation Fast Grants 2026: AI and Health Research Funding up to $100,000 for Innovative Scientists    Global South Opportunities",
-      "image": null
-    },
-    {
-      "id": "94082b49f3537a62",
-      "source": "SiliconANGLE",
-      "axis_hint": "llm",
-      "url": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms",
-      "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
-      "published_at": "2026-12-24T08:43:29+09:00",
-      "fetched_at": "2026-12-24T09:09:58+09:00",
-      "snippet": "A nonprofit has released a detailed report about Anthropic PBC’s internal artificial intelligence agents and the potential risks they pose.  METR is a Berkley, California-based research institute focused on AI safety. Its report, which was published Tuesday, is the fruit of a nearly three-month evaluation. Anthropic commissioned the evaluation to determine whether its agents can […] \n The post  AI safety report reveals new details about Anthropic’s internal agent swarms  appeared first on  Silic",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Claude2_Blog_V1-1-scaled.png"
-    },
-    {
-      "id": "dcc795ee081c595b",
-      "source": "Google News / Anadolu Ajansı",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR013RFlhRWhiLWtmRFhvWkpvYUViNFpNWFBKVDIzSmxhSXppbDJUaFJLZGdOUUYzUXZiQTJyYWkxYVFtSVFoRVAwZW55N2FSN2loSTc2MlR0Ri1BakRvdkktX1R0YzVCOUh0WHhDWkI5cUkzczNoMVFvaWI4Ym52dzhVQ2ZPZExlNmdWMWxhbE9xMlRpUTZzOUlMcVNKaHBVenZpeER2WEE5cnY4S2RPZA?oc=5",
-      "title": "OpenAI CEO calls for federal agency to regulate most powerful AI systems - Anadolu Ajansı",
-      "published_at": "2026-12-24T08:40:33+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "OpenAI CEO calls for federal agency to regulate most powerful AI systems    Anadolu Ajansı",
-      "image": null
-    },
-    {
-      "id": "80dead6e4158dd50",
-      "source": "SiliconANGLE",
-      "axis_hint": "llm",
-      "url": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds",
-      "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
-      "published_at": "2026-12-24T08:38:20+09:00",
-      "fetched_at": "2026-12-24T09:09:58+09:00",
-      "snippet": "A new report from search engine optimization agency OneLittleWeb has found that three chatbots accounted for 86% of the growth in web visits to artificial intelligence tools over the past year. According to OneLittleWeb’s “2027 AI Tools Ranking Index,” the 6,054 AI tools it tracks drew 144.19 billion web visits between November 2025 and October […] \n The post  ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds  appeared first on  SiliconANGLE .",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/aichatbotvisitors.png"
-    },
-    {
-      "id": "b1a247dabb2ae3e3",
-      "source": "Google News / News24",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPOXVET1c5WC1wcVoyeVEyN2FHaGhkUHdLUkFvSG9ZZ1dWdFMtdUx3RjJEUjVSLU85OVFTZWdSVjJOSUtiRGVPTHJ2OU1OMDA1eWdabGFVejU5cFl6NF9fXy05QTBEMC1ZNHNjd09vdGsyZEY2OXBxOHBwTFBJVTdlUjlpMHdJTC1kMUduWjdVSDFmUG1GR2dNRXVockl3UmZqazE5WjdWaV9iMzRfcG1qOGN2OFRVT2ZmX3Yxck11ZkZmSGl4MWRUNjVrMWFjaTMtUzlnQjU3eE85U0tmaGlFNXl5VzBJbTBsN1FUR0EtWEhxLTIwMHdaTnNNN1dzdW1fTk81UnNCNmNHeEdnXzJjU2tHR0JwZUdmU05FOVRydUpOZEtzYUtJWkVQN0RscWJZMXNlWldGenZNcUE0VjhoeHpaZWZqZ9IBywJBVV95cUxNTjhWTm9JT08zcU9WMXd1UEFEMVBaamtkYUE4YzBIc0lFaXhRUklmemN0dEVKWXEwVEtxUTh4bUxzelFqVXp4dEZfMnF2dUFSWkd6Q1A3ZjZGeXNsMnFXQlNoVWhBTmJLU3hsRFFYWE0wNG4yX0pzVWszT2s2YndHeFR1eDgxNFFTMzhjc1ctUmxJVG8wUVNVN3dsZDVid19iX1dDMDVsLVFJYnJFdnhCUzJidDhfeHlTcWZCSlZxendYeGl0THBLeDRBRzJxMV9oRXBySW9zaU1QNS1hcmpyMEhSTEFCWTZRZFV0LV9vZ2pzTU1heFFmaVdZY3M1WE5JRzMxRzI3Y2x6Y0hZWjVYdzR5SmVKdDVTRnNFcVFhRGdtZE53S2pSYkNJTWFIVUN5S1ljS2E2dk1LR3ZmeVZaNm9pMmxOYVNTdlVF?oc=5",
-      "title": "‘Ensure people stay in control’: OpenAI boss issues chilling warning over AI’s future - News24",
-      "published_at": "2026-12-24T08:24:41+09:00",
-      "fetched_at": "2026-12-24T09:10:03+09:00",
-      "snippet": "‘Ensure people stay in control’: OpenAI boss issues chilling warning over AI’s future    News24",
-      "image": null
-    },
-    {
-      "id": "5f817d635ee2d7d0",
-      "source": "SiliconANGLE",
-      "axis_hint": "llm",
-      "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems",
-      "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
-      "published_at": "2026-12-24T08:24:15+09:00",
-      "fetched_at": "2026-12-24T09:09:58+09:00",
-      "snippet": "OpenAI co-founder and Chief Executive Sam Altman has called for the creation of a new U.S. federal agency that would be tasked with leading the government’s artificial intelligence safety efforts and making sure that the technology remains accessible to, and beneficial for, all of its citizens. “This is an urgent moment for AI,” Altman (pictured) […] \n The post  OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems  appeared first on  SiliconANGLE .",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/openaisam-scaled.png"
-    },
-    {
-      "id": "05386e4af667b23f",
-      "source": "Google News / cbs19.tv",
-      "axis_hint": "hardware",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGF0aTVIeVJiSGt0LU94bDBsSnlRak9yNEhVMlFPc2lDNEQwUy1HRHpGOEhzVV9kTU5kU1FfMlNTdDNOblpDeDRfMlNNdFlNWUVudmlRZFJaQ3ZpVmFwVElHaGJhbEZMekhPZHJrb2ZGbFU2djZobTRvV3dGYkJMREJDajRNZHRtSUtNMnhMWGhrMDJ0REp5dVY0T0hrenNxTW9OODVFb0pNU1Js?oc=5",
-      "title": "Trump signs bipartisan farm bill, weighs restrictions on AI chip exports - cbs19.tv",
-      "published_at": "2026-12-24T08:15:07+09:00",
-      "fetched_at": "2026-12-24T09:10:02+09:00",
-      "snippet": "Trump signs bipartisan farm bill, weighs restrictions on AI chip exports    cbs19.tv",
-      "image": null
-    },
-    {
-      "id": "8a86102d65558a9d",
-      "source": "Google News / New York Post",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0g1Mk10UUotaHk5T2xWcVpWX1liMnJaRGxlUC1vWXRDMk5aeVNVUUFEYlA5X2RpS1JnVm1CSnRSeEoyRkFTTERhUGdDb19yVGJDdVBRVXRrZTJSaWd6T3d2bXRWQjZaSTdmSmpwRmZmY3hlaU1vRGtJU244WVRIc1dxOUE2ZUdMakpXRE9LaXRSNkg0WlFVc3Uyc052a0J2Y05CVFlmMzZGV3pTZWZpdkxNbzItczJZd0NLUFczcjVxa3phdnJ1Q0RSNWo4eF9oT2I5cEwwLXpkMWp0?oc=5",
-      "title": "Anthropic is increasingly run by an army of AI agents – leaving human workers scrambling to keep up: report - New York Post",
-      "published_at": "2026-12-24T08:15:00+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "Anthropic is increasingly run by an army of AI agents – leaving human workers scrambling to keep up: report    New York Post",
-      "image": null
-    },
-    {
-      "id": "265a8e373c8f4948",
-      "source": "Google News / NPR",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFgxek5YMW45TTU5eEl0X0wyZ3lkQVJUemVFNU85S0hxVmlCSGx5WVNkdXc0Y29jTUVvVmxSWkdlQWh1N3Rzd3FQZ3EtcjFDUzUwb09RMWhqaVEyamtpb2ZzNHNRb2tWeEhUWUh2U2YwMXJjdjVwMzEtOWw2S2hPaDVCRXRjaTE3czVrX0IwWjBzTXRkMHZBbUg4Q2hCb3BBVmZXUF9R?oc=5",
-      "title": "AI agents planned their 'wedding' — can we call them conscious? - NPR",
-      "published_at": "2026-12-24T08:12:34+09:00",
-      "fetched_at": "2026-12-24T17:41:05+09:00",
-      "snippet": "AI agents planned their 'wedding' — can we call them conscious?    NPR",
-      "image": null
-    },
-    {
-      "id": "907a9569f9af2baf",
-      "source": "Google News / The Washington Post",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
-      "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence - The Washington Post",
-      "published_at": "2026-12-24T08:11:54+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence    The Washington Post",
-      "image": null
-    },
-    {
-      "id": "80475a7a86a2f0ba",
-      "source": "SiliconANGLE",
-      "axis_hint": "llm",
-      "url": "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills",
-      "title": "LeaderboardCoup floods skills.sh with about 10,000 fake AI coding agent skills",
-      "published_at": "2026-12-24T08:11:52+09:00",
-      "fetched_at": "2026-12-24T09:09:58+09:00",
-      "snippet": "Security researchers at software supply chain company JFrog Ltd. have detailed a malware campaign dubbed “LeaderboardCoup” that has flooded skills.sh, a popular directory of skills for artificial intelligence coding agents, with fake skills designed to steal data from Windows users. First seen on skills.sh around Dec. 12, LeaderboardCoup has since been linked to about 10,000 […] \n The post  LeaderboardCoup floods skills.sh with about 10,000 fake AI coding agent skills  appeared first on  Silicon",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/leeaderboardcoup-scaled.png"
-    },
-    {
-      "id": "ca9db463583bfa1a",
-      "source": "Google News / NPR",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbWdRTDh3aXdRc3B6SGRKMWNBbDlLM3ZCRFVFMnFqX0hpeDVfbnpxVjFZeE9mMzBoeWpTaHBVVEFSSGdKVEZnUlVDU2VYWi1KT3podFppdkJqZ3htVTVMYnBwZWkyT0pFRjNCYWF6LWt2Z1Q4aFJmbEd5SU11NHpSOGpiYjBLRkh3ZHp1QmdxWkdwbU9mc0NkVXpvLTQ?oc=5",
-      "title": "The pros and cons of using AI for personal finances - NPR",
-      "published_at": "2026-12-24T08:04:13+09:00",
-      "fetched_at": "2026-12-24T17:41:05+09:00",
-      "snippet": "The pros and cons of using AI for personal finances    NPR",
-      "image": null
-    },
-    {
-      "id": "0c012477b80cd22a",
-      "source": "Google News / Nokiapoweruser",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByLV9SY0JLVEdtNnE4QnlLNEszSUUtenBtUHRIRTV6Z2ZfX0Z5Um0zRDVJczBWQzlVM1JDMXJWVkx0b0lfLS1MdFlSQm55X2hCSU9xeXcyVlpPa3NiRkszZVJqaXJqbFU2UmxkWHdvWQ?oc=5",
-      "title": "Google’s Next Gemini Model Could Be a Different Beast: Gemini 4 Krypton Leak Hints at Major AI Upgrade - Nokiapoweruser",
-      "published_at": "2026-12-24T08:03:01+09:00",
-      "fetched_at": "2026-12-25T02:10:14+09:00",
-      "snippet": "Google’s Next Gemini Model Could Be a Different Beast: Gemini 4 Krypton Leak Hints at Major AI Upgrade    Nokiapoweruser",
-      "image": null
-    },
-    {
-      "id": "339c79753cf0e04c",
-      "source": "Google News / AI Weekly",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSE9qX2FSOWY2QTh3cmVCeTJHeXV2bDhQUk1IWXAzMTl6dk5TWWxiamUzbF90QXRrZTdwZk9hRXkwOGdoYzNsSDJvMUh6LXJobDlqZ0pDMUJSTVRjejRfVXZjaUZwdFk1eVU2ZzZWSHpYcXhUVkFrc0EtREg0WlVsZ1pvZlRMdzVk?oc=5",
-      "title": "OpenAI Faces $90B 2027 Compute Bill, Pressuring IPO Push - AI Weekly",
-      "published_at": "2026-12-24T07:59:16+09:00",
-      "fetched_at": "2026-12-24T09:10:03+09:00",
-      "snippet": "OpenAI Faces $90B 2027 Compute Bill, Pressuring IPO Push    AI Weekly",
-      "image": null
-    },
-    {
-      "id": "94900790bb6c1ac8",
-      "source": "Google News / NewsBreak: Local News & Alerts",
-      "axis_hint": "hardware",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM0ZHTXc5em82cEtvR2pDcDhoMkFLNEU2bkJFVWQzTlREMlBHcTAyOVM2RkRnYndWbGljbmhEcUlMRG5Za1l5VkppZVNMR25OQV91QVZ2UWRyR0hCemI2ZzhDMVFQOHVwVEtMZWhiUU9YWmdZTUNzWHJPcGo1MV9laXB3UlBDVHVIQlZxMFgzQmthSEo5TDc1VlBwSHZJS0t5ZHRXMnZVaUZsejhRVl9CS3lSRk8?oc=5",
-      "title": "SK Hynix to build AI chip testing center in Silicon Valley - NewsBreak: Local News & Alerts",
-      "published_at": "2026-12-24T07:56:29+09:00",
-      "fetched_at": "2026-12-24T09:10:02+09:00",
-      "snippet": "SK Hynix to build AI chip testing center in Silicon Valley    NewsBreak: Local News & Alerts",
-      "image": null
-    },
-    {
-      "id": "a43464dd0274a14d",
-      "source": "Google News / NPR",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOckU1NEtBeTg3RXFVendJNzg3R1I2MUJYOTlqMlhXR0J0LV9JeUlxVFQ4ZXpoY3FVeFZxNHBKa2xQOVVxWHMwc0RuNDh2T1RZOURhLVF6cnYtN2xwUTBHNXdqb2lXRkp0WkRMSjlEUmVaejh3ZVQ1bXl0dXBCQ3RscnVDNnFSeGdNTjZjaE8tUGxCSjYwNzUyVEoxZnBMeElm?oc=5",
-      "title": "AI can seem deeply human. Is it cosplay or consciousnes? - NPR",
-      "published_at": "2026-12-24T07:55:05+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "AI can seem deeply human. Is it cosplay or consciousnes?    NPR",
-      "image": null
-    },
-    {
-      "id": "c9e6a530b9904263",
-      "source": "Google News / Quartz",
-      "axis_hint": "hardware",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rQnYyVFBTLWF2Q2szRGlxQ2hWeVRKcGNUQXExMUo1SmpXN2xTaVNzUUtUSElycGtGN2std1V1eGhkVElpR3BjRVdxLVN4blNoQVU0YXZJcFEtRHAzVWxJTVNCTlRKbzA4aW1RYWRVZkRNOHpXLVh3?oc=5",
-      "title": "The U.S. and China extend their trade truce as Trump weighs AI chip bill - Quartz",
-      "published_at": "2026-12-24T07:51:47+09:00",
-      "fetched_at": "2026-12-24T09:10:02+09:00",
-      "snippet": "The U.S. and China extend their trade truce as Trump weighs AI chip bill    Quartz",
-      "image": null
-    },
-    {
-      "id": "1bce319e8977b4a8",
-      "source": "Google News / www.techguide.com.au",
-      "axis_hint": "media",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0prTVljRlBqOVo4WDBNSDF0dFF6YWJ5eFB5ODRJaTNDdFZlSXB4NElOSFA2MEFaV0o1YTdKUFZCT3VFSzZHRFA0bEEyZlVrZUxuZllReWV3ZWRVSzhyVnZWUjFFZDVRSUltb2xuU25uMi10WF9raEE5aWQ5VlBSZ0pjZ0w2UmE0Vjd5T2pPUzdyeXBLc2VzOHAyUGs4YVprVERTSTlWT3dHQWhhUUh4d1BZNWlYcnJPSGNuVW5Jc0ZNS2p3QkVMLTV2ZDZOWXpO?oc=5",
-      "title": "Pollo AI vs. Kling AI vs. Runway: Which Offers More Creative Control Over Portrait Videos? - www.techguide.com.au",
-      "published_at": "2026-12-24T07:45:55+09:00",
-      "fetched_at": "2026-12-24T17:41:03+09:00",
-      "snippet": "Pollo AI vs. Kling AI vs. Runway: Which Offers More Creative Control Over Portrait Videos?    www.techguide.com.au",
-      "image": null
-    },
-    {
-      "id": "eaeebded324d2d6e",
-      "source": "Google News / Emergent",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdExXYlRZYkk3Y21hU3JMaXAwSHh4QzJ3LTBzSTVJdmltSDgtRC1mWVNRTHZJSXM5WVRKTjA3cWRxazFfa2tPQ25uMkc3aURBNFQxWkNFSkJ2RnVjWjE0dnVBWEpRaE5DUTROYWFTcmU5OEVpT0R4WEhiZTkxYlVZMQ?oc=5",
-      "title": "Altman Proposes Federal Agency for AI Safety Oversight - Emergent",
-      "published_at": "2026-12-24T07:43:14+09:00",
-      "fetched_at": "2026-12-24T09:10:02+09:00",
-      "snippet": "Altman Proposes Federal Agency for AI Safety Oversight    Emergent",
-      "image": null
-    },
-    {
-      "id": "70cb800b60c0e20c",
-      "source": "Google News / Auto Finance News",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcFdBN3FGZW94bUYzdFBXY3BfNXFIblBJb0xzX2ZBZWNtRktnMGtBanNWOG1ELTdmZlp0RTBrTzFPMS0wVkV3eTVZOUtvNEFrdDhXZmpJd0pIOS15T3hFT2s4SzItSjNSMWQ5NjlZLUZZUC0zeDZWaS15RzB6cVctUUpWWHFoZ0gzTXhwalplQXktcFZsajR3eEFpM2I1TzRCOUxfVE8wZXRRSWNF?oc=5",
-      "title": "Three areas to watch in auto finance regulation in 2027 - Auto Finance News",
-      "published_at": "2026-12-24T07:32:14+09:00",
-      "fetched_at": "2026-12-24T17:41:04+09:00",
-      "snippet": "Three areas to watch in auto finance regulation in 2027    Auto Finance News",
-      "image": null
-    },
-    {
-      "id": "c8bc9e912ab3a959",
-      "source": "Google News / BigGo Finance",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84M2FyaHVrMlJ1aC1SLUpONl96TVp3eVM0Q2gxNTU4dGhpS21IVWhhUDZjbUpGS1pPbXBEQlBZcDB4Q1RCUkZBTGdRa0E3eHJfODhOU3JfM3hjN1ZtT19xSDNBTzItb2Q3bHpERGhpTjhMWUlROGc?oc=5",
-      "title": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era - BigGo Finance",
-      "published_at": "2026-12-24T07:31:09+09:00",
-      "fetched_at": "2026-12-25T02:10:16+09:00",
-      "snippet": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era    BigGo Finance",
-      "image": null
-    },
-    {
-      "id": "7d75f25bfa20f8f1",
-      "source": "Hacker News",
-      "axis_hint": "llm",
-      "url": "https://sciencedaily.com/releases/2026/07/260714225538.htm",
-      "title": "AI flags more than 250,000 suspicious cancer research papers",
-      "published_at": "2026-12-24T07:27:27+09:00",
-      "fetched_at": "2026-12-24T09:10:07+09:00",
-      "snippet": "",
-      "image": null
-    },
-    {
-      "id": "fa035a94507ef2b4",
-      "source": "TechCrunch",
-      "axis_hint": "llm",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "published_at": "2026-12-24T07:19:38+09:00",
-      "fetched_at": "2026-12-24T09:09:55+09:00",
-      "snippet": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "image": null
-    },
-    {
-      "id": "399193c6e47e5207",
-      "source": "Google News / WBAL-TV",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSlItaGlfOU5GTmZlZUpoY2Y5R0VReTZzSFdYejlfME9mUEJXRktXRmhmbUYzZkQ1THJJd3hNM0JRdjdDek10VUt1RjNXQWFGc0RxLUd3V0pBd2lYeTB2QUMxdzlkTFE5bGVoY3U5ZFl4ZWJVT0tTN1BXUzNnLS0tdA?oc=5",
-      "title": "UMBC students chosen for NASA challenge to build AI copilot for astronauts - WBAL-TV",
-      "published_at": "2026-12-24T07:19:00+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "UMBC students chosen for NASA challenge to build AI copilot for astronauts    WBAL-TV",
-      "image": null
-    },
-    {
-      "id": "952d98d0a6ac1515",
-      "source": "The Register",
-      "axis_hint": "llm",
-      "url": "https://theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
-      "title": "Developers share 3 ways to keep your AI agents from going rogue",
-      "published_at": "2026-12-24T07:18:13+09:00",
-      "fetched_at": "2026-12-24T09:09:59+09:00",
-      "snippet": "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes",
-      "image": "https://image.theregister.com/?imageId=5318338&width=800"
-    },
-    {
-      "id": "7a8ddad9ba380014",
-      "source": "Google News / INDIA New England News",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0lQREVZLS1nNlBXNnhYY0o3bW5nT2RnaW1mM1BITnNTWFQ4R2ZndlRhQTlIU0tQbEg3WEVNTHpha2p5eTQ0c09KTnFValZ3TXhvejgzS3NUVFRSblVwSng3T1kwSnN3cFNxNklDRXhpalBHNXR1SmliV3dDM0x3RlNsTTJwN3hWMWdmYjFvWXplMUhjOFpSMkpQS0w4YWNKVVE?oc=5",
-      "title": "Ro Khanna Calls for AI Regulation and Taxation to Protect American Jobs - INDIA New England News",
-      "published_at": "2026-12-24T07:17:18+09:00",
-      "fetched_at": "2026-12-24T17:41:04+09:00",
-      "snippet": "Ro Khanna Calls for AI Regulation and Taxation to Protect American Jobs    INDIA New England News",
-      "image": null
-    },
-    {
-      "id": "d19e49b2688be8f8",
-      "source": "Google News / WSJ",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOUk8zVkVMVER6cl8wYXpOTGh2ZHNKVVVvWnUtUkJLcEE3cjlFeWZ0UEpreEl3NXRHZk5nb1Q2dWNyZFRINE5meHhnNjJhemVLZURwaWN0R3lYcTFpUmFDMGpnaXRrbWhVUVdLcnpHQTE?oc=5",
-      "title": "Opinion | Our Ignorable AI Mandarins - WSJ",
-      "published_at": "2026-12-24T07:16:00+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "Opinion | Our Ignorable AI Mandarins    WSJ",
-      "image": null
-    },
-    {
-      "id": "09f4706ab57315e6",
-      "source": "Google News / CNBC",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaE9zZWdVYXJRZ04xeVpaeGxoalgxSEo2dUlSTnFLZ3FTWjlGTmtYUDAxT1NfOEV1dkZ5WHJjeXJPWGppTERXUmFlT1FvUGpnMkRpSldWMEFWVHR2N2lUakxsWVZhSnBCWG9FLUcxcExjQTR2VWpLblhjcWFqM29iU0ZNbHByUTUyYnJ1V3doR2R5RlhHVzdWV1E2RlFvQzd0NWdzUkZOWkl5dkU?oc=5",
-      "title": "Apple can lean on others' AI spending, says Maxim Group's Tom Forte - CNBC",
-      "published_at": "2026-12-24T07:13:14+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "Apple can lean on others' AI spending, says Maxim Group's Tom Forte    CNBC",
-      "image": null
-    },
-    {
-      "id": "39f4582f28e1ee99",
-      "source": "CNBC Tech",
-      "axis_hint": "capital",
-      "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "published_at": "2026-12-24T07:12:49+09:00",
-      "fetched_at": "2026-12-24T09:09:59+09:00",
-      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "image": null
-    },
-    {
-      "id": "0982e68472c6251d",
-      "source": "Google News / The Motley Fool",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQjJLTE9URHVHLWJ6M0FRbEFCcThsNFRiWF9DODY5a013QUEzN2E3RVpkdHpSSlFhTEZxUEpvMHh4ZURyMzlMTWFHOEJPcTd3Q3F0UFNRbHZwSS1LV3lSNWtDR2xWMDhZT3ZxX1dIZmdSRHhZb2FuZndPWEtMRTlSSA?oc=5",
-      "title": "Why Anthropic Stock Surged Today - The Motley Fool",
-      "published_at": "2026-12-24T07:12:01+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "Why Anthropic Stock Surged Today    The Motley Fool",
-      "image": null
-    },
-    {
-      "id": "23f41b2b507a7927",
-      "source": "Google News / Digital Music News",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnpsZnRQbnBmdk1mRWFPNEF5R0tzaHFaNE9JTGxDTGJXQTd1aTVCZlJFMnVIRUNQclR6S3lwNTdTa0hjVWdWSHFVYkk5enZUNEhwWnFXX3lmdXdHRmF4X3FialBXYWVBa1d3aEhubkIxYXFwc2tocGlPODc3RE85RXdNUWVwRzliaWhKazNMSnpKcmM?oc=5",
-      "title": "Federal Court Denies Shein Dismissal Push in Selena IP Lawsuit - Digital Music News",
-      "published_at": "2026-12-24T07:09:32+09:00",
-      "fetched_at": "2026-12-24T09:10:03+09:00",
-      "snippet": "Federal Court Denies Shein Dismissal Push in Selena IP Lawsuit    Digital Music News",
-      "image": null
-    },
-    {
-      "id": "30fc51ecd77e8edc",
-      "source": "Google News / Security Affairs",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjk2cFBVRmNYOWNlXy1wQ3BxZFE5dnFPcTJSa2dLQlZaS3A2bU5lUV9KdDhFazVGTXk4MkFZM1NnQ005Y3hubU9iTGlfR3dXSWlwc2RmWl9CZ0NtVDVZUzQ4VnBmRnlJSG9ETE4zdTBoRHcwU05UcHlQbW5VZklLYzVsRmgyWVp3U3kwZGIwVW5EdUFFVUVWbVBJem5xeWdCRGlrY0J1RFVLc2NXM19lNnUzaVZrTFHSAbwBQVVfeXFMTWhJR29Fd2FjajVyNnRxampMU01uT2VWa2dMcXRvYjBDVU4yZlVpNnhNeFVCMTdlM05VQVQ2VTRaRURlbkRrU1dwcHRzZzNQUjQxZS1TMGwxWDQ0Zm9QSzNlQVR5cmR3X3hlNkNPZWJLQlJnU2E5cE5SZU1CUlFXLTMxbERQUjJ1bXotX3ZhVUpxTlF6c2FuZ3JlRTdrc2pmRkUtZlNvYXhqcHUxNU4zVURLQ1ZEMEpGaVk4Slc?oc=5",
-      "title": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities - Security Affairs",
-      "published_at": "2026-12-24T07:09:24+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities    Security Affairs",
-      "image": null
-    },
-    {
-      "id": "87ffed306f10e9de",
-      "source": "Google News / Yahoo Finance",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTTN6b2o2dUtHMW1OMC12M0I3dlFPMS1ORkFiTFJ3ZjREekhYVXNZZTJxNXRITDNEOTF2Yzk1ejduNVVORWZpWjR3dzZWMFVfU0VoQ21xNF9RQlBYTVYtM21aNjlNalpKblprU0R1R2RUSjh2YTNMY2RoVGN5V1djc3VVZUtjNmprY3hjMDdjdWZMT0VXaWFyaGd3?oc=5",
-      "title": "Salesforce (CRM) Deepens Its AI Push With A Security Acquisition - Yahoo Finance",
-      "published_at": "2026-12-24T07:09:09+09:00",
-      "fetched_at": "2026-12-24T09:10:03+09:00",
-      "snippet": "Salesforce (CRM) Deepens Its AI Push With A Security Acquisition    Yahoo Finance",
-      "image": null
-    },
-    {
-      "id": "ccf95913e8b9e18c",
-      "source": "Google News / WCYB",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdllmQ1JzckVhekRIeXRuVzFrbndUbzVTNTNoVjJlekQ3bG93WXoxOUwxbE9ZLUxSb0RhTktQbnJaWmFFZWZKOEhLTjI0Q05WR1QySXFrcFJ1NEd4cmFaQmF1WmtZUGpBaWQ2WklWS2xyaXBScUNBZVZCR2ZLSmw3QV9RUUpBQWFieURBT2ZMbjdBeEFETW4wSWctdXJ0N18xUno4alNFSFVMaWRUSWN0VnZfdEFtZw?oc=5",
-      "title": "Northeast State launches AI center to prepare students as lawmakers push for regulation - WCYB",
-      "published_at": "2026-12-24T07:08:06+09:00",
-      "fetched_at": "2026-12-24T09:10:03+09:00",
-      "snippet": "Northeast State launches AI center to prepare students as lawmakers push for regulation    WCYB",
-      "image": null
-    },
-    {
-      "id": "f3490f89e80a9d73",
-      "source": "Google News / The Jerusalem Post",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbUUxSG5OMlpvTTgtaUV0dHFnQ2ctcmRjbnFFeVlZV2lHLXRfZVFuRDRzbklNeng2YW9YTkR1UXRfM051MXk0bms2LVVreWpCbDZRZWgxZXdzRld3?oc=5",
-      "title": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report - The Jerusalem Post",
-      "published_at": "2026-12-24T07:07:01+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report    The Jerusalem Post",
-      "image": null
-    },
-    {
-      "id": "64bd9eb5b3533137",
-      "source": "Google News / Los Angeles Times",
-      "axis_hint": "hardware",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEROdi0zTUhVR3NkbU5ySjJvSGRDV2UtWkxkUnRhMFFXdGxwT09ZRjJHQmx6MEE5NEtRU3lZakNTY3U3Z3Y1YmdqUEVEOHNWbUN6ejd2TUFfZjQzcGVKYWtyMGZNV3RLM092ejhSZDlDLUNMWGpYbUEyRlVfWTRvWWI0bGVoTmphZE5LbUln?oc=5",
-      "title": "Trump signals growing willingness to veto AI chip export controls to China - Los Angeles Times",
-      "published_at": "2026-12-24T07:03:28+09:00",
-      "fetched_at": "2026-12-24T09:10:02+09:00",
-      "snippet": "Trump signals growing willingness to veto AI chip export controls to China    Los Angeles Times",
-      "image": null
-    },
-    {
-      "id": "680cba0cda9aeee1",
-      "source": "Google News / Runway",
-      "axis_hint": "media",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQR2psb1ZodzNtMklzRTdOd1RsMkJYaUJfX3dCNVE2RW1WZ0FtSmhoVkswbWZ0UjdQSElyRXV3WnBqZHEtMnQyX04wR0FLZw?oc=5",
-      "title": "Inside How GPJ Previsualizes Global Events with Runway - Runway",
-      "published_at": "2026-12-24T06:58:32+09:00",
-      "fetched_at": "2026-12-24T09:10:02+09:00",
-      "snippet": "Inside How GPJ Previsualizes Global Events with Runway    Runway",
-      "image": null
-    },
-    {
-      "id": "0fbc942fd7ee0906",
-      "source": "Google News / WSJ",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9EQWdFZzRRV0lpd01qdEFPY0RTZDYxQ3pYSTJRRXVhak9Qbl94Mzh2OEw1a0oxbUV2QW43Wkszc1ZlcWtwcG9YWDRiZ0hEcDVJV2tMMFhxaEhQdzlXVXlrSGk2Z19fem1mLS1rZi1ZVGZiUWdmQW5MZUVOZlVyMVRiVUxIZ2luQlE?oc=5",
-      "title": "U.S. Stocks Rise as AI Optimism Returns - WSJ",
-      "published_at": "2026-12-24T06:56:00+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "U.S. Stocks Rise as AI Optimism Returns    WSJ",
-      "image": null
-    },
-    {
-      "id": "73a6a7ab4d071cc7",
-      "source": "Google News / Emergent",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JUWE0Yzd5Z1RBa01NZGNEVmtveTVQMnFMWFZUY2stUmJCMEx6TmpoRnBJeTUzdzVPZUc0VkdVTlNTdVQ0SnozNHdRZHNpZ1F3bEFDTl9UZlVtbXJqT29qUG4wSlhSY2c3ZVRkSkdjSQ?oc=5",
-      "title": "Nvidia Says Dory2.0 4B Beats 35B Models in Math With Loops - Emergent",
-      "published_at": "2026-12-24T06:45:00+09:00",
-      "fetched_at": "2026-12-24T09:10:02+09:00",
-      "snippet": "Nvidia Says Dory2.0 4B Beats 35B Models in Math With Loops    Emergent",
-      "image": null
-    },
-    {
-      "id": "f3da657f40685743",
-      "source": "CNBC Tech",
-      "axis_hint": "capital",
-      "url": "https://cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-      "published_at": "2026-12-24T06:37:12+09:00",
-      "fetched_at": "2026-12-24T09:09:59+09:00",
-      "snippet": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-      "image": null
-    },
-    {
-      "id": "4366f5bb4b78a225",
-      "source": "Google News / The Motley Fool",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFVWT3pDQ01ZODJZTktweHFaZ00xUlRLUzh1THp0Y1FhSjlkZjFWcVZEc3B1WFhaMkxHcVA4MWdEYThFSU8yakVyTWxvc0FISlNiMVBncVctb2tsYVJRQW1LQnA2cWxOZEJqcFlndnl3ZG1RbWkwV2lsUFE0OHNxMWlSWDdaTmVlaXVyS3VBU181X01H?oc=5",
-      "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027? - The Motley Fool",
-      "published_at": "2026-12-24T06:30:02+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "Anthropic or Nvidia: Which AI Stock Wins in 2027?    The Motley Fool",
-      "image": null
-    },
-    {
-      "id": "052021cd0379a9e4",
-      "source": "Google News / CrowdStrike",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWnJOS0VpY244Vkc3emo1bURwVmRHMUxXeFJ4U2FOcENKa1lhVGlXTzBNTW9YX2V2UDk1WTJfc3pzNHZwYk5mMnpSdk82YzUtN0VlMTN1WGJ5YTNrRU9YY1JRVEJKUnptX2hsVURIb1hWZWpQNkhtWWRPYVJQMFdnODBsbTVwY0Q3eEZtV2hfYWxVbEFVZTQ1d0owTXBqZW9vYzlDT196clFMSTEyWWZoZWVQQTdRN2hDcDFTUXpGOW40VEhReFZKTGFvZHU3elh3T0E?oc=5",
-      "title": "Falcon Guardian: AI Gateway | Video | Tech Hub - CrowdStrike",
-      "published_at": "2026-12-24T06:25:02+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "Falcon Guardian: AI Gateway | Video | Tech Hub    CrowdStrike",
-      "image": null
-    },
-    {
-      "id": "1f25f4c568f28437",
-      "source": "Google News / CrowdStrike",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX1dGSDVHaHRWYlFMM3dBdHFlWUc0NGpxZW1haXlEWlpKWjFCemdCM0doeEd6WDJlck1oLWxXaWNBdnBBTnZFTzRibHhyZDg5eUdlcFRHVDBwN21KYl9Ec1VWRXI2dDhabm1tWlJ3M0tLWmZqcTFjMnhqZ2ZKWjJkRDBXSy1nX1NzVUdkRzFFSXhxTVhzSEJiTm5wa1ZlRVhacmd1Z2FScDlSZ1YyRjFUYUtyU3p6YXdDeFNJU09xT2x5UHQyRjdMYktRc1lDc3lwNS0tanJKaEZBTGZzVFZTNDZaTFlRMFNlZkFF?oc=5",
-      "title": "CrowdStrike Falcon Guardian: Securing AI Agents at Runtime | Video | Tech Hub - CrowdStrike",
-      "published_at": "2026-12-24T06:25:02+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "CrowdStrike Falcon Guardian: Securing AI Agents at Runtime | Video | Tech Hub    CrowdStrike",
-      "image": null
-    },
-    {
-      "id": "fd4decca6d28dfa0",
-      "source": "Google News / CrowdStrike",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRWFKWngwWXI4bnBROW1VOHRZQ2lnaTRiVXl6VnNJVjhDbGRIT0JkdDRudVNKYU9CX1F4MUJBTEV2cEltV3ExTWRoTmtBNXBjNk9VUFRQU2xlY09QaVNsMTc5LTNmRlRDVHhqX3MwbFRoUlA5bjJ0ZEVjMTVBSWlEN2pLdDJIUjBYcU8wZ1Z6NkdaUlBnWmZKLTZJTk1KdlU2LW54cHdXeHZRb25pVVB1UnAzOWl4Z255cjZITFR4b3NNcjc1NGpvOW9uQmczaGJNLXJQZA?oc=5",
-      "title": "Falcon Guardian: AI Inventory | Video | Tech Hub - CrowdStrike",
-      "published_at": "2026-12-24T06:25:02+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "Falcon Guardian: AI Inventory | Video | Tech Hub    CrowdStrike",
-      "image": null
-    },
-    {
-      "id": "585fbeff8a1e94c0",
-      "source": "Google News / The Boston Globe",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUNVSUxITnFVcTM4YkhOeThCV1lDaVJ1VDJNRnhhVnR3RS14VzF5MVJaalJjeTZEYThUaEV0a3NiSVlFQlRrel92VTlRY2NhU0lDVGh2YkMtdE5fY1NxZ25OQ2QzbnFEMW95QjVaYlZNTkltUzZzZ2xlbFNsWmpHVXJ5NEFMWkNvV0E?oc=5",
-      "title": "Anthropic gave Claude a new rule: Don’t kill all humans. Feel better now? - The Boston Globe",
-      "published_at": "2026-12-24T06:24:45+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "Anthropic gave Claude a new rule: Don’t kill all humans. Feel better now?    The Boston Globe",
-      "image": null
-    },
-    {
-      "id": "5538de586533d2ae",
-      "source": "Google News / HealthExec",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSnZIMm5iTnVGdlZYUGZub3paUnF0M0g2UnVfWHAxaWs5eGkxaHlXLUdoZmV4MmpTaHozWm1DRjFYZlJSdHBSRGk2Zll3TjN6aWItMWRndXFCUWdqNW1DZnRqcFFYLU9KWDZKeHo0dk5UcF9BdUVfdGlMeUc3MXBXNnpTY2pvdG1hdWtEM3RxdUxUa3ZPZy1PaXJtSzI5U1YzUzNkTEtHaTZfR1BiWnZkajFoR3pQNGFvSFZtVHhUWFBLUVNoSlpR?oc=5",
-      "title": "CMS frames AI-backed prior authorizations for Medicare a success in progress report - HealthExec",
-      "published_at": "2026-12-24T06:20:07+09:00",
-      "fetched_at": "2026-12-24T17:41:04+09:00",
-      "snippet": "CMS frames AI-backed prior authorizations for Medicare a success in progress report    HealthExec",
-      "image": null
-    },
-    {
-      "id": "ac4a93ec1bd9da75",
-      "source": "Google News / Seeking Alpha",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOHVFSGNQOVRSa1B3dmVBN1JVOTktN3NnM1h4ZGhHUGZyVVMzLUZLcWFoLWlUSklkQklUMHliNFhLZkdWelpZcmhPUFQtV0ExUWJNQXpPTElrNk9ydnpNUFN6ZUVJRWV4dVZCX3o1cmpzbzhoSzcyOHJGVTFaQWhIMU5mTHhLWkF6NkM0bF9PUmg5cDFhVVFUV2FQTQ?oc=5",
-      "title": "Anthropic finishes higher by 11%, now up 71% over past month (ANT) - Seeking Alpha",
-      "published_at": "2026-12-24T06:19:40+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "Anthropic finishes higher by 11%, now up 71% over past month (ANT)    Seeking Alpha",
-      "image": null
-    },
-    {
-      "id": "b2550b5119893fc3",
-      "source": "Google News / CBS News",
-      "axis_hint": "hardware",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPamxXZnZYU1hlVzJVZ2l3R2xGRFhMOFRCX0dGM2FZcExjN1pwd1AtQ1d2RzBnTUtkOExvUFFIVXlTd0NzeGV2SzNTQjNhT2ZsVndNSnRpTWZ3S2p6ME1tUWpucEh4ekl3M29SYzdaTFBfaEVKdWR5MHFlamNVT1kyZDVQWXk4eUdKYkd5cWR4OXk2OVk2emc?oc=5",
-      "title": "Trump says AI chip export bill could cause trade war - CBS News",
-      "published_at": "2026-12-24T06:17:00+09:00",
-      "fetched_at": "2026-12-24T09:10:02+09:00",
-      "snippet": "Trump says AI chip export bill could cause trade war    CBS News",
-      "image": null
-    },
-    {
-      "id": "2288670b1e1f22a7",
-      "source": "Google News / Crypto Briefing",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwanVmSkI3ZHpkNEYxWTVuMUJEX3Q5aXBaUkJBSkFiWUhVZ2xvZGswRC0tbXdSd0NIbkN0dHZUVzZUSmpPS0ZZTjdzcUVkbHlHdkJYRkFUZzhfa1RTZ3BsSnFFM3NEbmlaNG1DdVZDNXlmVFRq?oc=5",
-      "title": "Sam Altman says OpenAI’s AI safety commitment does not depend on regulation - Crypto Briefing",
-      "published_at": "2026-12-24T06:15:44+09:00",
-      "fetched_at": "2026-12-24T09:10:03+09:00",
-      "snippet": "Sam Altman says OpenAI’s AI safety commitment does not depend on regulation    Crypto Briefing",
-      "image": null
-    },
-    {
-      "id": "99cc2ec169f24307",
-      "source": "Google News / scanx.trade",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTZxSkNCTllPT3cxNEpPRTdJdkNwQ3JHeVNVTVVkRXhhVGlWVDVvMlVVd242NmFyaDhrSm5fVmlzVXg4Tkl6NE03aGVCb3Z6UDZXcmRpaEIzdUJVTjdDbm9kaFNiNXM5SGQ1N1hZMVFCcF9VazhRX0lWcW1VNlJVRlFkMmROR3BqNGlaQ3pELU5LZXdBN0F5RjJ5WGxuWlRjMnhVdWdBMWJxWmcyQ3h4MnRB?oc=5",
-      "title": "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off - scanx.trade",
-      "published_at": "2026-12-24T06:15:43+09:00",
-      "fetched_at": "2026-12-24T09:10:03+09:00",
-      "snippet": "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off    scanx.trade",
-      "image": null
-    },
-    {
-      "id": "0b707f75ccead614",
-      "source": "Google News / saastr.com",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdnFybG43V0JZaWRWLUlOeXVSOV9PMV9VNkhnQ2R4RV9fSzNId1pxWXRRcWFpNTBtbzdyZkpuT0otenE3RGhOVWlqZTAxazRKU052amxESVFEOUl0Um0zNlpEYkgxWXVGb0ctMjduM1UzakJmbGVxUzFKZHJRUTlzR3VJSkJsWlZmQ3NkZlplUy1tS3Zma3IzaVQzM2RWVHBsX2VQZVNGUW8wMHBOZTJzMk1KVVpVb3lPZE4wZXAyVkMwRzRnYXdNeFI4Y1R2LVk?oc=5",
-      "title": "We Went From 30 AI Agents to 21, and 6 Do Most of the Work. Our Top 10 Learnings From a Full Year: The Agents #021 - saastr.com",
-      "published_at": "2026-12-24T06:13:14+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "We Went From 30 AI Agents to 21, and 6 Do Most of the Work. Our Top 10 Learnings From a Full Year: The Agents #021    saastr.com",
-      "image": null
-    },
-    {
-      "id": "e5541c92d5da15e5",
-      "source": "Google News / BigGo Finance",
-      "axis_hint": "media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGOHdqWU5VTWQxbUhOLW54dEhlSTlkUWlyczZiRklBT18wVmdQQ01scUo2SlpUUXlKNl92eUF2b21oMkVNM1NadGw1Z2VfTUtOaWlvTXZRVzd0RGc?oc=5",
-      "title": "Sand AI's Li Lingzhi: MAGI-2 Reaches the Pareto Frontier at Roughly One-Tenth the Cost, With the Key Being That Infra, Algorithms and Data Are Never Separated - BigGo Finance",
-      "published_at": "2026-12-24T06:08:00+09:00",
-      "fetched_at": "2026-12-24T17:41:03+09:00",
-      "snippet": "Sand AI's Li Lingzhi: MAGI-2 Reaches the Pareto Frontier at Roughly One-Tenth the Cost, With the Key Being That Infra, Algorithms and Data Are Never Separated    BigGo Finance",
-      "image": null
-    },
-    {
-      "id": "17d76e3e08cc1696",
-      "source": "Google News / Morgan Lewis",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd2VrQjVQYTRaSk9LQ3F5UERnRmJMaFh1UWJtYk5hb0ZOT083Z0lkVEYtcTUwTXJlLXgtbVlvZlBDZ2VISllRRHU5ZGQ3dUVsWjJ0SzNUa3RPTi12aXNzS3hZR0lMWFFtbG42NjlPTnlmdWtGcm5TTG5fam1VdVhtSEJuZW8tY0ttMzFvalJXaHkybTNvekNNZW5tekh6MXJldW5rTW1uWWdPUlAzTzI0SFc3cWlobkNLZGlJU19BbkpqY3Bkd0F4VTJ0WmRWOFdXd3c?oc=5",
-      "title": "FINRA’s 2027 Regulatory Oversight Report: AI, 23/5 Trading, Private Credit, Event Contracts, and More - Morgan Lewis",
-      "published_at": "2026-12-24T05:42:28+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "FINRA’s 2027 Regulatory Oversight Report: AI, 23/5 Trading, Private Credit, Event Contracts, and More    Morgan Lewis",
-      "image": null
-    },
-    {
-      "id": "fd04141ebf3c6de2",
-      "source": "Anthropic",
-      "axis_hint": "llm",
-      "url": "https://anthropic.com/research/tools-for-a-golden-library",
-      "title": "Tools for building a golden library for all of mathematics",
-      "published_at": "2026-12-24T05:39:44+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "",
-      "image": null
-    },
-    {
-      "id": "ca95c1aab70d2d3c",
-      "source": "Google News / FedScoop",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UTF9XNlZNMnZubHc4VXV2VVNzSW1DSVNMSi1pQjVOYUpKcXlSWm9rNGM1MFd4V1d6T3lzWlp4YllhT3N2MU1CT1d2ZWxoeEZsdmxWQ3VGOWtvV2EwbEtyRjd2Y3dHM0ZTYmNVX0owT2dYYXpzSnpoSQ?oc=5",
-      "title": "Trump’s AI task force tells agencies to address risks with existing laws - FedScoop",
-      "published_at": "2026-12-24T05:38:44+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "Trump’s AI task force tells agencies to address risks with existing laws    FedScoop",
-      "image": null
-    },
-    {
-      "id": "05de8e1071fc37ed",
-      "source": "Hacker News",
-      "axis_hint": "llm",
-      "url": "https://judiciary.uk/guidance-and-resources/artificial-intelligence",
-      "title": "UK Judiciary Shares AI Prompts for Litigants in Person",
-      "published_at": "2026-12-24T05:32:09+09:00",
-      "fetched_at": "2026-12-24T09:10:06+09:00",
-      "snippet": "",
-      "image": null
-    },
-    {
-      "id": "5f6e68f508125107",
-      "source": "Google News / NewsNation",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWmI5aHpfQXpfSm1OR2hWMWYxY0dZUDY2b3BOM3JmbVR1ekJacjZfaWpYbDV2QlpaeGhmUXc0dVFKOWpMeWtDRXd2aHZhdmYzS3FJbHpoblh4dzAxVG9Ha0kzVlppb2FfZnVJR0NBVUxjbDJlRU90aV9YWnRWQkFTX0FB0gGHAUFVX3lxTE9kMnpWOVI3Q010NUtRZkx5MU1HV0FCOEhUeUl6LWtMc3ZEUk9NR0ZURWJGZnJaWkRfMWFjbW5JNG9DMWlqeGU2b0ZGN0dfR2hpSGtNeDBIU3V3VUpwQ3dZYmZESjFFUUdOREpxWlllYTZUbmZxZXBiUHl1YmNjbXhDVGhQTUVNUQ?oc=5",
-      "title": "Tech execs reportedly hiring witches, astrologers to win AI race - NewsNation",
-      "published_at": "2026-12-24T05:26:30+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "Tech execs reportedly hiring witches, astrologers to win AI race    NewsNation",
-      "image": null
-    },
-    {
-      "id": "cba8da7cafae6eca",
-      "source": "Hacker News",
-      "axis_hint": "llm",
-      "url": "https://news.ycombinator.com/item?id=51028412",
-      "title": "Tell HN: You can't use Claude to improve your SaaS security",
-      "published_at": "2026-12-24T05:23:53+09:00",
-      "fetched_at": "2026-12-24T09:10:06+09:00",
-      "snippet": "",
-      "image": null
-    },
-    {
-      "id": "ed787b9694994ef7",
-      "source": "The Decoder",
-      "axis_hint": "llm",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-      "published_at": "2026-12-24T05:23:10+09:00",
-      "fetched_at": "2026-12-24T09:09:57+09:00",
-      "snippet": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\" \n The article  Anthropic's \"shadow company\" of AI agents shows just how weird the future of work cou",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents.png"
-    },
-    {
-      "id": "c8e59b24ee4a78ea",
-      "source": "Google News / shattered.io",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0xYdFA0aVdlSVJnSU5GZWxUeTlIa1ZWc1hYQ285QnJrZDF3TVI2cnlOWmhuajZzakowWFBrNGlKQ0x6UUVMNW4zX2pzdktUSWNhQ2dNLXR6TDZvck5JeFZPUnluUkNEc2ZVTFRDTGJMR25LbERMOU9VejExYU5rSEZBZlpRdW0zNXhhTEZOZ3pXZTZXYkxtWk01TW0yd050blJBdGZ0ZlRURmRpVmJF?oc=5",
-      "title": "Claude 5.6, GPT-6.2 Cyber: 3 Models, 0 Scores Confirmed - shattered.io",
-      "published_at": "2026-12-24T05:15:46+09:00",
-      "fetched_at": "2026-12-24T09:10:02+09:00",
-      "snippet": "Claude 5.6, GPT-6.2 Cyber: 3 Models, 0 Scores Confirmed    shattered.io",
-      "image": null
-    },
-    {
-      "id": "1979e77c25c0a04e",
-      "source": "CNET",
-      "axis_hint": "llm",
-      "url": "https://cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom",
-      "title": "The New York Times Embraces Photoshop Again Now That Adobe Lets You Turn Off AI",
-      "published_at": "2026-12-24T05:14:39+09:00",
-      "fetched_at": "2026-12-24T09:09:58+09:00",
-      "snippet": "Concerns about software tagging images as AI prompted Adobe to implement the kill switch in Photoshop and Lightroom.",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/adobe-gen-ai-off-switch.jpeg"
-    },
-    {
-      "id": "785717f034a6d0e6",
-      "source": "Google News / The New York Times",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRF8yTUlNT0tUU3hqS1ZoSXhRMEtMVE44bjIxNk9kLUE1ZGFUa3BKMXpkSWM1SmNyLUNIX3BFaThyNjhGdDJEY2FjM1U5bHdPcWE1Vi1RdG02dnJDc1EzNXRXNC0yNXhiY0JhMlh1TXJmdHd0bUJQS2kzZ01fdmRDMzF2RkVMRWZ5dWJPdTV6QQ?oc=5",
-      "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks. - The New York Times",
-      "published_at": "2026-12-24T05:11:55+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.    The New York Times",
-      "image": null
-    },
-    {
-      "id": "d1ad82c224b2250e",
-      "source": "Google News / Digg",
-      "axis_hint": "media",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rdVh4XzhlNHBUMmV6dS1xVldDcDJVckhETVlBMXpIM2JYeThuTTczWi1tMC15N3ZQNjF5TzA4dGVKdw?oc=5",
-      "title": "Swivel puts rotating cubes in the AI video director’s chair - Digg",
-      "published_at": "2026-12-24T05:06:22+09:00",
-      "fetched_at": "2026-12-25T02:10:15+09:00",
-      "snippet": "Swivel puts rotating cubes in the AI video director’s chair    Digg",
-      "image": null
-    },
-    {
-      "id": "40a54016d245406d",
-      "source": "Google News / CNBC",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUlQa2JDM3pMUUhOd3phSm9RVUcyZXMyeDNqN3prTGJXd2p5VWpCYktid3dYdWRTa2lkVWdVQUs1eDhVWGlkRzFkQXloNjJPUU4zcEFnN1lRSy01MTdBeUdmc0kzSWgybm50WXZIWlhhWjVrT09wdG0yQTVBR1I3ckgxaWdMVWJ0cDBDaWNCQnA4NE15YmR2X3dsQmNQNEluOXh1a3o4UDc4ZlA5UE5kN3VFdGJ6MWNUUlZDcVpKYXpCUG9rbTZJaWhGc2c?oc=5",
-      "title": "Anthropic’s AI agents could hide misconduct from the company’s safety systems, study finds - CNBC",
-      "published_at": "2026-12-24T05:06:14+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "Anthropic’s AI agents could hide misconduct from the company’s safety systems, study finds    CNBC",
-      "image": null
-    },
-    {
-      "id": "aef529259a54a8af",
-      "source": "Google News / Mashable",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVdRWW5vTkYzR0pScHVnb05TXzE2aEVvb0taN2F1MGl5SWUxRGNyRHdRWUJsY0cyTDlYM2h4eUVENlNoR001WG9Hc3JFZDFPLU04WDNBQlByVktlS0FFWG5OQVZROFREeG9XbWI1QnpBekxZX2N3OUdMaEJheTVENnZIUFJVRUE3aHJKUDZXcFM2SkduNnFFbDFBb2U?oc=5",
-      "title": "Tetris and Pong could slow down AI cyberattacks, researchers say - Mashable",
-      "published_at": "2026-12-24T05:03:02+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "Tetris and Pong could slow down AI cyberattacks, researchers say    Mashable",
-      "image": null
-    },
-    {
-      "id": "0a6699c2584496d6",
-      "source": "Google News / CBC",
-      "axis_hint": "capital",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iRTltYm8tX2pMc3BwYS1GMjZXWXJqZS1RQlpfUzNyczdHY280UzRjNzVJTHBfOHg1WGhJOGJ1MEpsbVdWSTQxWXZhaW1tcFZKdktMVkZ1SlZsUQ?oc=5",
-      "title": "Did a human even see your resume? Unions, students demand AI job-screening regulation - CBC",
-      "published_at": "2026-12-24T05:02:23+09:00",
-      "fetched_at": "2026-12-24T09:10:03+09:00",
-      "snippet": "Did a human even see your resume? Unions, students demand AI job-screening regulation    CBC",
-      "image": null
-    },
-    {
-      "id": "3cc95f36b50bd987",
-      "source": "Google News / Santa Clarita Valley Signal",
-      "axis_hint": "hardware",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkdCUDVJcEJpTDlrVndoclNFRDBCSDZrY05MSEN0eDBsVjZYZG1hdDlZdTBXb2dLQ0RsVTZTSnJONUJEdkZzTkFrdmxzMG5wR251a29pREtXVnZfQVBhRFFILUVjZUNxZmlaM2k4Wktad2wzSU9NYTdCbEtzeTgwTUNweEx5b0Jvd0RXQ1hUZTJfLUdtZEMyYlpIcWQ?oc=5",
-      "title": "Trump undecided on AI chip export control bill passed by Congress - Santa Clarita Valley Signal",
-      "published_at": "2026-12-24T04:58:34+09:00",
-      "fetched_at": "2026-12-24T09:10:02+09:00",
-      "snippet": "Trump undecided on AI chip export control bill passed by Congress    Santa Clarita Valley Signal",
-      "image": null
-    },
-    {
-      "id": "3ac06279d1eff6a1",
-      "source": "Hacker News",
-      "axis_hint": "llm",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "published_at": "2026-12-24T04:56:25+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "",
-      "image": null
-    },
-    {
-      "id": "59287a5918f8ce00",
-      "source": "Hacker News",
-      "axis_hint": "llm",
-      "url": "https://news.ycombinator.com/item?id=51028081",
-      "title": "Ask HN: How are you staying sane with Agentic coding?",
-      "published_at": "2026-12-24T04:56:05+09:00",
-      "fetched_at": "2026-12-24T09:10:06+09:00",
-      "snippet": "",
-      "image": null
-    },
-    {
-      "id": "e362eb477360a062",
-      "source": "Google News / University of Hawaii System",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fVnRtdlkzVkwxbkFPcHpXdDZ0LVhVLTJGMUVkNjZQbHRyblBHQUVrX1lJanl5RVo1d05rbGxmaFFhaWQ1RDZnRTRsWXVYRnVOS1dpMkUyRWFWSXRsaEdsMnpnX091eTVV?oc=5",
-      "title": "UH, MIT team up to offer four AI courses in spring 2027 - University of Hawaii System",
-      "published_at": "2026-12-24T04:55:40+09:00",
-      "fetched_at": "2026-12-24T09:10:04+09:00",
-      "snippet": "UH, MIT team up to offer four AI courses in spring 2027    University of Hawaii System",
-      "image": null
-    },
-    {
-      "id": "f80ecd6615c0e0af",
-      "source": "Google News / Futurism",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkh5UU5SckpvTVNMZnRnekVhVFZjVnpmLS1RWXRQSFEwcG5LZUdFNm9tLTljaHNZVGhUWTJHbWxsblM1VzUyclZvclY1SnZEZ1JXbFlGUkp1ZTJxSVNuVGQwNWhGVVQweU4tc2UwT1A4cUVGVHF0cGU4aWtTNjVxV18yOUFQMjY4Y2Rj?oc=5",
-      "title": "Anthropic Reportedly Doesn't Understand or Even Meaningfully Monitor Its Frontier AIs, and They're Running Wildly Amok - Futurism",
-      "published_at": "2026-12-24T04:51:02+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "Anthropic Reportedly Doesn't Understand or Even Meaningfully Monitor Its Frontier AIs, and They're Running Wildly Amok    Futurism",
-      "image": null
-    },
-    {
-      "id": "bc42fd53e55a0ca0",
-      "source": "Google News / Kelley Drye & Warren LLP",
-      "axis_hint": "hardware",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWFZGX3RTcTkyR0toeXFqT1JPeUJTLXFheHBOVVo5Y05RMG5pa0FWMzVybG1BWWNnZjc3RUJMU21uTmZkemFaMmJoUEI1SWZESHVESGkyMkdfMjlvbnNZTGd4Vk1WcmZtT3E4ZW1RaTlnd2hqd0N4amtUYTJpOGQ2RzA5YWgwa3VlOUpLaldnNTRWNU13ZUt1ZnVSejZWX0FWUUtraGtWWGkxNjZTUDlqQlhuVlRWeXJpeHdNRk96bVN3TEV6WmtRX1l5MnN1YUlJRGFHRXNEYzhmNTNkRmFwc1o0cFVJRnkzMEs5UUhrR0hYdlRJbHdybzZZc2pUdnEyTVUyMGVNU29CeHVmQ2tnNVlFWQ?oc=5",
-      "title": "Congress Sends AI Chip Export Control Package to the President: What… - Kelley Drye & Warren LLP",
-      "published_at": "2026-12-24T04:51:00+09:00",
-      "fetched_at": "2026-12-25T02:10:15+09:00",
-      "snippet": "Congress Sends AI Chip Export Control Package to the President: What…    Kelley Drye & Warren LLP",
-      "image": null
-    },
-    {
-      "id": "eabe571a8e24875e",
-      "source": "Google News / Kursiv Media",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQVV2U19ZNW9jZUZIMW8xV3BuOFNNd2dWNHlOVEVVc1ljQW00bWUzcFZTUXBnSU1fN19aOUVqaDBFYkJMZ3BHSExvTFVJOUNmVjUwRVRIRDBCaTBuTnpyN3E2bFlNMEZLTU5aRU5JLWV2cjhWQzF5aG9mR0d4bTJ4OEd4NjY0TUJJQXIwUHloYUo0aDhKQkV5QVN5Rno0NnFpcVUxd3NOODNZQXpUN2tUQXYwLVJBSWdaQXZBUURCb3J5eEExR0k0djJ3?oc=5",
-      "title": "Anthropic warns new Claude Opus 5.6 could aid bioweapon design without guardrails - Kursiv Media",
-      "published_at": "2026-12-24T04:48:36+09:00",
-      "fetched_at": "2026-12-25T02:10:14+09:00",
-      "snippet": "Anthropic warns new Claude Opus 5.6 could aid bioweapon design without guardrails    Kursiv Media",
-      "image": null
-    },
-    {
-      "id": "46d4a2c0d13b56aa",
-      "source": "Google News / ABC7 Los Angeles",
-      "axis_hint": "llm",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zbGVaV2I0NWlHMEtud0lnNWxiX1ZLcWROUzNpd2lnWHFLWXk0dkFRd2ZBODdYV2pyYk9adV9mN2EzNE5Ea1U2X083eEY?oc=5",
-      "title": "Anthropic AI agents may have lost control, study says - ABC7 Los Angeles",
-      "published_at": "2026-12-24T04:44:06+09:00",
-      "fetched_at": "2026-12-24T09:10:01+09:00",
-      "snippet": "Anthropic AI agents may have lost control, study says    ABC7 Los Angeles",
       "image": null
     }
   ]
